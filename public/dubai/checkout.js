@@ -90,12 +90,22 @@
     var done = function (title, msg) {
       box.innerHTML = '<div class="ok"><h1>' + title + '</h1><p>' + msg + '</p><p>Pedido <b>' + o.id + '</b></p><p><a href="/">Voltar à loja</a></p></div>';
     };
-    if (o.status === 'PAID' || o.status === 'AUTHORIZED') return done('✅ Pagamento aprovado!', 'Obrigado pela compra! Enviamos os detalhes para o seu e-mail.');
+    if (o.status === 'PAID' || o.status === 'AUTHORIZED') {
+      if (window.fbq && !o.__trackedPurchase) {
+        o.__trackedPurchase = true;
+        window.fbq('track', 'Purchase', { value: o.total / 100, currency: 'BRL' });
+      }
+      return done('✅ Pagamento aprovado!', 'Obrigado pela compra! Enviamos os detalhes para o seu e-mail.');
+    }
     if (o.status === 'REFUSED') {
       box.innerHTML = '<div class="ok"><h1 style="color:#a11">Pagamento recusado</h1><p>' + (o.refusedReason || 'Tente novamente via Pix.') + '</p><p><a href="/checkout">Tentar novamente</a></p></div>';
       return;
     }
     if (o.pix && o.pix.qrcode) {
+      if (window.fbq && !o.__trackedPay) {
+        o.__trackedPay = true;
+        window.fbq('track', 'AddPaymentInfo', { value: o.total / 100, currency: 'BRL' });
+      }
       box.innerHTML = '<div class="pix"><h2 style="justify-content:center">Pague com Pix</h2><p>Escaneie o QR Code ou copie o código abaixo. Total: <b>' + brl(o.total) + '</b></p>' +
         '<img src="/api/qr?d=' + encodeURIComponent(o.pix.qrcode) + '" alt="QR Code Pix"><div class="code" id="pcode">' + o.pix.qrcode + '</div>' +
         '<button class="btn gold" id="cp">Copiar código Pix</button><p id="st" style="margin-top:14px;color:#666">⏳ Aguardando pagamento...</p><p><small>Pedido ' + o.id + '</small></p></div>';
@@ -133,5 +143,8 @@
       return;
     }
     render();
+    if (window.fbq) {
+      window.fbq('track', 'InitiateCheckout', { value: cart.total_price / 100, currency: 'BRL', num_items: cart.items.reduce(function (s, i) { return s + i.quantity; }, 0) });
+    }
   });
 })();

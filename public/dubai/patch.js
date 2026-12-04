@@ -1,4 +1,16 @@
 (function () {
+  var PIXEL_ID = '2981303918892033';
+  if (!window.fbq) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    window.fbq('init', PIXEL_ID);
+    window.fbq('track', 'PageView');
+    if (/\/products\//i.test(location.pathname)) window.fbq('track', 'ViewContent');
+  }
+
   var KEY = 'de_cart_v1';
   var catalogPromise = null;
   var catalogCache = null;
@@ -173,6 +185,9 @@
         saveRaw(raw);
         var cart = buildCart(cat);
         var item = cart.items.find(function (i) { return i.variant_id === lastId; }) || cart.items[0];
+        if (window.fbq && item) {
+          window.fbq('track', 'AddToCart', { value: item.price / 100, currency: 'BRL', content_name: item.title, content_ids: [String(item.variant_id)], content_type: 'product' });
+        }
         return { status: 200, data: item };
       }
       if (pathname === '/cart/change.js' || pathname === '/cart/update.js') {
