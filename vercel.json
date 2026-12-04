@@ -1,8 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": null,
-  "buildCommand": "",
-  "outputDirectory": "LOJA/www.evocencia.com",
   "cleanUrls": true,
   "rewrites": [
     { "source": "/checkout", "destination": "/checkout.html" },

@@ -4,7 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
-const SITE = path.join(ROOT, 'LOJA', 'www.evocencia.com');
+const SITE = path.join(ROOT, 'public');
 
 try {
   for (const l of fs.readFileSync(path.join(__dirname, '.env'), 'utf8').split(/\r?\n/)) {
