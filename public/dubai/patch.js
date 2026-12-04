@@ -46,9 +46,52 @@
   function updateBadges(arr) {
     var count = (arr || readRaw()).reduce(function (s, x) { return s + (x.quantity || 0); }, 0);
     document.querySelectorAll('.header__cart-count,.cart-count').forEach(function (n) { n.textContent = count; });
+    if (catalogCache) renderMiniCart(catalogCache);
   }
 
-  function buildCart(cat) {
+  var brlFmt = function (c) { return (c / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }); };
+  function renderMiniCart(cat) {
+    var drawer = document.querySelector('#mini-cart, .mini-cart');
+    if (!drawer) return;
+    var cart = buildCartNoBadge(cat);
+    var hdrSpan = drawer.querySelector('.drawer__header span, .drawer__title span');
+    if (hdrSpan) hdrSpan.textContent = cart.item_count === 1 ? '1 item' : (cart.item_count + ' itens');
+    var content = drawer.querySelector('.mini-cart__content');
+    if (!content) return;
+    if (!cart.items.length) {
+      content.classList.add('mini-cart__content--empty');
+      content.innerHTML = '<div class="mini-cart__empty-state" style="text-align:center;padding:36px 16px"><p class="heading h4">Seu carrinho está vazio</p><a href="/" class="button button--primary button--full" style="margin-top:16px">Veja nossos produtos</a></div>';
+      return;
+    }
+    content.classList.remove('mini-cart__content--empty');
+    content.innerHTML =
+      '<div style="padding:12px 16px;flex:1;overflow-y:auto">' +
+        cart.items.map(function (it, idx) {
+          return '<div style="display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #eee">' +
+            '<img src="' + it.image + '" style="width:54px;height:54px;object-fit:contain;border:1px solid #eee;border-radius:6px;background:#fff">' +
+            '<div style="flex:1;min-width:0"><div style="font-size:13px;font-weight:600;line-height:1.25">' + it.title + '</div>' +
+            '<div style="font-size:12px;color:#555;margin-top:4px">' + brlFmt(it.price) + '</div>' +
+            '<div style="display:flex;align-items:center;gap:6px;margin-top:6px">' +
+              '<button type="button" data-mc-q="' + (idx + 1) + '" data-v="' + (it.quantity - 1) + '" style="width:24px;height:24px;border:1px solid #ccc;background:#fff;border-radius:4px;cursor:pointer">-</button>' +
+              '<span style="font-size:13px;min-width:18px;text-align:center">' + it.quantity + '</span>' +
+              '<button type="button" data-mc-q="' + (idx + 1) + '" data-v="' + (it.quantity + 1) + '" style="width:24px;height:24px;border:1px solid #ccc;background:#fff;border-radius:4px;cursor:pointer">+</button>' +
+              '<b style="margin-left:auto;font-size:13px">' + brlFmt(it.line_price) + '</b>' +
+            '</div></div></div>';
+        }).join('') +
+      '</div>' +
+      '<div style="padding:14px 16px;border-top:1px solid #e6e2d8;background:#fff">' +
+        '<div style="display:flex;justify-content:space-between;font-size:15px;font-weight:700;margin-bottom:12px"><span>Subtotal</span><span>' + brlFmt(cart.total_price) + '</span></div>' +
+        '<a href="/checkout" style="display:block;text-align:center;background:#1cad6a;color:#fff;padding:13px;border-radius:8px;font-weight:600;text-decoration:none;font-size:15px">Finalizar compra</a>' +
+        '<a href="/cart.html" style="display:block;text-align:center;color:#555;margin-top:8px;font-size:13px;text-decoration:underline">Ver carrinho completo</a>' +
+      '</div>';
+    content.querySelectorAll('[data-mc-q]').forEach(function (b) {
+      b.onclick = function () {
+        handleCartApi('/cart/change.js', { line: +b.dataset.mcQ, quantity: +b.dataset.v });
+      };
+    });
+  }
+
+  function buildCartNoBadge(cat) {
     var raw = readRaw();
     var items = [];
     raw.forEach(function (l) {
@@ -67,13 +110,17 @@
     });
     var total = items.reduce(function (s, i) { return s + i.line_price; }, 0);
     var count = items.reduce(function (s, i) { return s + i.quantity; }, 0);
-    updateBadges(raw);
     return {
       token: 'dubai-essence', note: '', attributes: {},
       original_total_price: total, total_price: total, total_discount: 0,
       item_count: count, items: items, requires_shipping: true, currency: 'BRL',
       items_subtotal_price: total, cart_level_discount_applications: []
     };
+  }
+
+  function buildCart(cat) {
+    updateBadges(readRaw());
+    return buildCartNoBadge(cat);
   }
 
   function parsePayload(body) {
@@ -228,7 +275,21 @@
   }, true);
 
   updateBadges();
-  loadCatalog();
+  loadCatalog().then(function (cat) { renderMiniCart(cat); });
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('[data-action="toggle-mini-cart"],.header__cart-toggle,.ev-card__btn')) {
+      setTimeout(function () { loadCatalog().then(function (cat) { renderMiniCart(cat); }); }, 150);
+    }
+  }, true);
+  // Evita que o tema sobrescreva o mini-cart apos rerenderizacao
+  var mcEl = document.querySelector('#mini-cart, .mini-cart');
+  if (mcEl && typeof MutationObserver !== 'undefined') {
+    new MutationObserver(function () {
+      if (mcEl.querySelector('.mini-cart__empty-state') && readRaw().length && catalogCache) {
+        renderMiniCart(catalogCache);
+      }
+    }).observe(mcEl, { childList: true, subtree: true });
+  }
 
   if (/\/cart(\.html)?$/i.test(location.pathname)) {
     var brl = function (c) { return (c / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }); };
