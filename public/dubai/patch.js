@@ -277,6 +277,12 @@
         try { var u = new URL(href); location.href = u.pathname + u.search + u.hash; } catch (ex) { location.href = '/'; }
         return;
       }
+      if (a.classList.contains('pagination__nav-item') || a.classList.contains('pagination__next') || a.classList.contains('pagination__prev') || /[?&]page=\d+/.test(href)) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        location.href = a.href;
+        return;
+      }
     }
     var btn = e.target.closest && e.target.closest('button[name="checkout"],.yampi_purchase_confirmation_btn');
     if (btn) { e.preventDefault(); go(); }
@@ -303,6 +309,57 @@
         renderMiniCart(catalogCache);
       }
     }).observe(mcEl, { childList: true, subtree: true });
+  }
+
+  // Intercept search form submit
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.tagName === 'FORM' && /\/search\b/.test(f.getAttribute('action') || '')) {
+      e.preventDefault();
+      var qInput = f.querySelector('input[name="q"],input[type="search"],input[type="text"]');
+      var q = qInput ? qInput.value.trim() : '';
+      location.href = '/search?q=' + encodeURIComponent(q);
+    }
+  }, true);
+
+  if (/\/search(\.html)?$/i.test(location.pathname)) {
+    var norm = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+    var renderSearch = function () {
+      var params = new URLSearchParams(location.search);
+      var q = (params.get('q') || '').trim();
+      var qn = norm(q);
+      loadCatalog().then(function (cat) {
+        var seen = {};
+        var list = [];
+        Object.keys(cat).forEach(function (k) {
+          var p = cat[k];
+          if (!p || seen[p.product_id]) return;
+          seen[p.product_id] = true;
+          if (!qn || norm(p.title + ' ' + (p.sku || '')).indexOf(qn) >= 0) list.push(p);
+        });
+        var host = document.querySelector('main') || document.querySelector('#main') || document.body;
+        host.innerHTML =
+          '<div style="max-width:1200px;margin:28px auto;padding:0 16px;font-family:Poppins,Arial,sans-serif">' +
+            '<h1 style="font-size:22px;margin:0 0 8px">' + (q ? ('Resultados para "' + q.replace(/</g, '&lt;') + '"') : 'Todos os Perfumes') + '</h1>' +
+            '<p style="color:#666;margin:0 0 20px">' + list.length + ' produto(s) encontrado(s)</p>' +
+            (list.length ? ('<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px">' +
+              list.slice(0, 60).map(function (p) {
+                var pix = Math.round(p.price * 0.9);
+                return '<div style="background:#fff;border:1px solid #e6e2d8;border-radius:10px;padding:12px;display:flex;flex-direction:column">' +
+                  '<a href="' + p.url + '" style="text-decoration:none;color:inherit;flex:1">' +
+                    '<img src="' + p.image + '" alt="" style="width:100%;height:190px;object-fit:contain;margin-bottom:10px">' +
+                    '<div style="font-size:14px;font-weight:600;line-height:1.3;margin-bottom:8px">' + p.title + '</div>' +
+                  '</a>' +
+                  '<div style="font-size:16px;font-weight:700;color:#111">' + brlFmt(pix) + ' <span style="font-size:12px;font-weight:400;color:#1a8a4a">no PIX</span></div>' +
+                  '<div style="font-size:12px;color:#666;margin-bottom:10px">ou ' + brlFmt(p.price) + ' no cartão</div>' +
+                  '<a href="' + p.url + '" style="display:block;text-align:center;background:#1c1b1b;color:#fff;padding:9px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600">Ver produto</a>' +
+                '</div>';
+              }).join('') + '</div>') : '<p>Nenhum perfume encontrado. Tente outro termo.</p>') +
+          '</div>';
+      });
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderSearch);
+    else renderSearch();
   }
 
   if (/\/cart(\.html)?$/i.test(location.pathname)) {
