@@ -269,10 +269,24 @@
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
-    if (a && /(^|\/)(a\/)?checkout\/?(\?|#|$)/.test(a.getAttribute('href'))) { e.preventDefault(); go(); }
+    if (a) {
+      var href = a.getAttribute('href') || '';
+      if (/(^|\/)(a\/)?checkout\/?(\?|#|$)/.test(href)) { e.preventDefault(); go(); return; }
+      if (/evocencia\.com/i.test(href)) {
+        e.preventDefault();
+        try { var u = new URL(href); location.href = u.pathname + u.search + u.hash; } catch (ex) { location.href = '/'; }
+        return;
+      }
+    }
     var btn = e.target.closest && e.target.closest('button[name="checkout"],.yampi_purchase_confirmation_btn');
     if (btn) { e.preventDefault(); go(); }
   }, true);
+  document.querySelectorAll('a[href*="evocencia.com"]').forEach(function (a) {
+    try { var u = new URL(a.href); a.href = u.pathname + u.search + u.hash; } catch (ex) {}
+  });
+  document.querySelectorAll('form[action*="evocencia.com"]').forEach(function (f) {
+    try { var u = new URL(f.action); f.action = u.pathname + u.search; } catch (ex) {}
+  });
 
   updateBadges();
   loadCatalog().then(function (cat) { renderMiniCart(cat); });
