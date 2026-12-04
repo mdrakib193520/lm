@@ -1,0 +1,1370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="pt-BR" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://www.evocencia.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www.evocencia.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www.evocencia.com/collections/all.atom"/>
+  <title>Evocencia Perfumes</title>
+  <updated>2026-11-16T11:19:36-03:00</updated>
+  <author>
+    <name>Evocencia Perfumes</name>
+  </author>
+  <entry>
+    <id>https://www.evocencia.com/products/9147813593305</id>
+    <published>2026-11-16T11:19:36-03:00</published>
+    <updated>2026-11-16T11:19:36-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/promocao-preco-de-custo-lattafa-yara-queima-de-estoque"/>
+    <title>Perfume Lattafa Yara Feminino - 100ml [últimas unidades]</title>
+    <s:type></s:type>
+    <s:vendor>Minha loja</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/514fgZbeCiL._AC_SY450__1_7e24208d-fb85-480a-9b04-4b6a649e1bb7.jpg?v=1742755826"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Minha loja<br>
+        <strong>Tipo: </strong><br>
+        <strong>Preço: </strong>
+            129.90 - 159.90
+            <a href="https://www.evocencia.com/products/promocao-preco-de-custo-lattafa-yara-queima-de-estoque">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://www.evocencia.com/products/9147813593305</id>
+      <title>100ml Cada</title>
+      <s:price currency="BRL">129.90</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://www.evocencia.com/products/9147813593305</id>
+      <title>200ml Cada</title>
+      <s:price currency="BRL">159.90</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419637584089</id>
+    <published>2026-11-16T11:19:35-03:00</published>
+    <updated>2026-11-16T11:19:35-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/nishane-hacivat-x-extrait-de-parfum-100-ml"/>
+    <title>Nishane – Hacivat X Extrait de Parfum 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT5deout.de2026_14_46_12-6.png?v=1794822818"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            1850.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Nishane Hacivat X, brilho contemporâneo em uma assinatura intensa</h2><p>O <strong>Nishane Hacivat X Extrait de Parfum 100 ml</strong> combina energia, elegância e presença em uma criação de nicho feita para quem gosta de ser lembrado. Sua leitura frutada e amadeirada entrega uma aura luminosa, sofisticada e cheia de personalidade.</p><h3>Uma fragrância de presença</h3><ul>
+<li>
+<strong>Perfil vibrante:</strong> uma interpretação contemporânea, expressiva e refinada da perfumaria de nicho.</li>
+<li>
+<strong>Faceta frutada e amadeirada:</strong> equilíbrio entre luminosidade, textura e profundidade.</li>
+<li>
+<strong>Alta concentração:</strong> a versão Extrait de Parfum valoriza uma experiência intensa e envolvente na pele.</li>
+<li>
+<strong>Para ocasiões especiais:</strong> perfeito para encontros, celebrações e momentos em que sua presença merece destaque.</li>
+</ul><h3>O detalhe que muda toda a presença</h3><p>Hacivat X veste a pele como um terno impecável: começa chamando atenção, ganha elegância com o tempo e deixa uma lembrança marcante. É o tipo de fragrância que transforma confiança em assinatura olfativa.</p><p><strong>Conteúdo:</strong> 100 ml<br><strong>Concentração:</strong> Extrait de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Extrait de Parfum</s:tag>
+    <s:tag>Hacivat X</s:tag>
+    <s:tag>Nishane</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419637584089</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1850.00</s:price>
+      <s:sku>hacix</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419637518553</id>
+    <published>2026-11-16T11:19:35-03:00</published>
+    <updated>2026-11-16T11:19:35-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/nishane-wulong-cha-edp-100-ml"/>
+    <title>Nishane – Wulong Cha EDP 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/f4269678-439e-4ec5-9889-c939559b996e.png?v=1794822817"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            2200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Nishane Wulong Cha, a clareza elegante do chá cítrico</h2><p>O <strong>Nishane Wulong Cha EDP 100 ml</strong> apresenta uma interpretação luminosa e sofisticada da perfumaria de nicho. Sua proposta combina sensação de frescor, transparência e refinamento, criando uma assinatura que transmite cuidado e presença com naturalidade.</p><h3>O que torna Wulong Cha especial?</h3><ul>
+<li>
+<strong>Perfil fresco e elegante:</strong> uma fragrância inspirada na leveza do chá e na energia dos cítricos.</li>
+<li>
+<strong>Assinatura versátil:</strong> ideal para dias de trabalho, encontros e momentos em que você deseja perfumar-se com discrição sofisticada.</li>
+<li>
+<strong>Sensação de limpeza refinada:</strong> uma presença clara, confortável e revigorante na pele.</li>
+<li>
+<strong>Frasco de 100 ml:</strong> tamanho completo para aproveitar a fragrância em diferentes ocasiões.</li>
+</ul><h3>Um ritual de frescor e sofisticação</h3><p>Wulong Cha transforma o ato de perfumar-se em uma pausa elegante. Imagine uma xícara de chá recém-preparado em um ambiente iluminado, com o frescor cítrico envolvendo a pele e deixando uma impressão limpa, moderna e memorável.</p><p><strong>Conteúdo:</strong> 100 ml<br><strong>Concentração:</strong> Eau de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Nishane</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419637518553</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">2200.00</s:price>
+      <s:sku>cha</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419637420249</id>
+    <published>2026-11-16T11:19:35-03:00</published>
+    <updated>2026-11-16T11:19:35-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/sospiro-basso-edp-100-ml"/>
+    <title>Sospiro – Basso EDP 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/magnific__prompt-1-o-fundo-precisa-ser-totalmente-branco-fff__5297.png?v=1794822816"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            1799.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Sospiro Basso: uma expressão de elegância na perfumaria de nicho</h2><p>O <strong>Sospiro Basso Eau de Parfum 100 ml</strong> integra a seleção de perfumes de nicho da <strong>Sartori Perfumes</strong>. Uma escolha para quem valoriza o perfume como parte do próprio estilo e deseja explorar uma assinatura pessoal além das escolhas habituais.</p><h3>Um ritual que acompanha seu estilo</h3><p>Imagine o momento de finalizar sua produção e escolher o perfume que acompanhará você. Basso convida a transformar esse gesto em um ritual de cuidado, dando ao seu repertório uma nova expressão de sofisticação.</p><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Sospiro.</li>
+<li>
+<strong>Fragrância:</strong> Basso.</li>
+<li>
+<strong>Concentração:</strong> Eau de Parfum (EDP).</li>
+<li>
+<strong>Volume:</strong> 100 ml.</li>
+<li>
+<strong>Categoria:</strong> perfumaria de nicho.</li>
+</ul><p>Explore o <strong>Sospiro Basso</strong> na Sartori Perfumes e faça da escolha do seu perfume uma extensão da sua identidade.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:tag>Sospiro</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419637420249</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1799.00</s:price>
+      <s:sku>basso</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419637354713</id>
+    <published>2026-11-16T11:19:35-03:00</published>
+    <updated>2026-11-16T11:19:35-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/sospiro-vibrato-edp-100-ml"/>
+    <title>Sospiro – Vibrato EDP 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/sospiro_vibrato_clean_4x5_4bfb786c-a975-47f5-8dfe-66355f3da9d6.jpg?v=1794822813"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            1849.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Sospiro Vibrato, sofisticação em forma de perfume</h2><p>O <strong>Sospiro Vibrato EDP 100 ml</strong> é uma fragrância de nicho criada para quem procura mais do que um perfume: uma assinatura olfativa com presença, elegância e personalidade.</p><p>Seu frasco guarda a proposta luxuosa da Sospiro, uma marca reconhecida por transformar a perfumaria em uma experiência sensorial. Vibrato é uma escolha refinada para acompanhar ocasiões especiais, encontros e momentos em que cada detalhe importa.</p><p>Ao vestir essa fragrância, você leva consigo uma impressão marcante e sofisticada, ideal para quem valoriza perfumes exclusivos e não quer passar despercebido. Uma peça de destaque para a coleção de qualquer apreciador da alta perfumaria.</p><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Sospiro</li>
+<li>
+<strong>Fragrância:</strong> Vibrato</li>
+<li>
+<strong>Concentração:</strong> Eau de Parfum</li>
+<li>
+<strong>Volume:</strong> 100 ml</li>
+<li>
+<strong>Categoria:</strong> Perfume de nicho</li>
+</ul><p><strong>Uma fragrância para marcar presença com elegância e personalidade.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>perfume de nicho</s:tag>
+    <s:tag>Sospiro</s:tag>
+    <s:tag>Vibrato</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419637354713</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1849.00</s:price>
+      <s:sku>vibra</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419638010073</id>
+    <published>2026-11-16T11:19:34-03:00</published>
+    <updated>2026-11-16T11:19:34-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/nishane-deziro-extrait-de-parfum"/>
+    <title>Nishane – Deziro Extrait de Parfum</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT5deout.de2026_14_50_33-8.png?v=1794822822"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            1799.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Nishane Deziro, intensidade refinada para quem deixa marca</h2><p>O <strong>Nishane Deziro Extrait de Parfum</strong> representa a ousadia elegante da perfumaria de nicho. Uma criação de presença envolvente, com textura sofisticada e personalidade suficiente para transformar o perfume em parte essencial do seu estilo.</p><h3>Uma fragrância com atitude</h3><ul>
+<li>
+<strong>Perfil marcante:</strong> composição expressiva para quem prefere fragrâncias com identidade.</li>
+<li>
+<strong>Elegância contemporânea:</strong> combina profundidade e refinamento em uma presença cuidadosamente construída.</li>
+<li>
+<strong>Experiência envolvente:</strong> acompanha a pele com intensidade e cria uma aura memorável.</li>
+<li>
+<strong>Concentração Extrait:</strong> entrega uma leitura rica e sofisticada da perfumaria de nicho.</li>
+</ul><h3>Seu momento, sua assinatura</h3><p>Deziro é o perfume para quando você não quer apenas completar o visual, mas definir a atmosfera. Uma borrifada prepara o terreno, envolve a presença e deixa no ar a sensação de alguém que sabe exatamente o que quer.</p><p><strong>Concentração:</strong> Extrait de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Deziro</s:tag>
+    <s:tag>Extrait de Parfum</s:tag>
+    <s:tag>Nishane</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419638010073</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1799.00</s:price>
+      <s:sku>dezi</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419637879001</id>
+    <published>2026-11-16T11:19:34-03:00</published>
+    <updated>2026-11-16T11:19:34-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/nishane-ani-x-edp-100-ml"/>
+    <title>Nishane – Ani X EDP 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT5deout.de2026_14_45_58-1.png?v=1794822821"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            1989.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Nishane Ani X, a sofisticação vibrante de uma nova assinatura</h2><p>O <strong>Nishane Ani X EDP 100 ml</strong> apresenta uma leitura luminosa e contemporânea da perfumaria de nicho. É uma fragrância envolvente, elegante e expressiva, criada para quem gosta de combinar conforto, personalidade e presença.</p><h3>Uma composição para ser lembrada</h3><ul>
+<li>
+<strong>Perfil moderno:</strong> uma assinatura sofisticada, calorosa e cheia de movimento.</li>
+<li>
+<strong>Presença equilibrada:</strong> envolve a pele com elegância sem perder frescor e personalidade.</li>
+<li>
+<strong>Versatilidade:</strong> acompanha encontros, eventos e momentos em que você quer marcar presença.</li>
+<li>
+<strong>Frasco de 100 ml:</strong> volume completo para fazer da fragrância parte do seu estilo.</li>
+</ul><h3>O prazer de ter uma assinatura própria</h3><p>Ani X tem o charme de uma peça exclusiva no guarda-roupa: reconhecível, refinada e fácil de tornar sua. Uma fragrância para usar quando o momento pede confiança com um toque de originalidade.</p><p><strong>Conteúdo:</strong> 100 ml<br><strong>Concentração:</strong> Eau de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Ani X</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Nishane</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419637879001</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1989.00</s:price>
+      <s:sku>anix</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419637780697</id>
+    <published>2026-11-16T11:19:34-03:00</published>
+    <updated>2026-11-16T11:19:34-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/nishane-hacivat-extrait-de-parfum-100-ml"/>
+    <title>Nishane – Hacivat Extrait de Parfum 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT5deout.de2026_14_46_04-3.png?v=1794822819"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            1899.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Nishane Hacivat, elegância luminosa com presença marcante</h2><p>O <strong>Nishane Hacivat Extrait de Parfum 100 ml</strong> é uma criação de nicho vibrante, refinada e cheia de personalidade. Sua assinatura frutada e amadeirada une brilho, sofisticação e profundidade para acompanhar quem gosta de entrar em um ambiente deixando uma impressão inesquecível.</p><h3>Por que escolher Hacivat?</h3><ul>
+<li>
+<strong>Presença expressiva:</strong> uma fragrância de alto impacto, pensada para quem valoriza uma assinatura reconhecível.</li>
+<li>
+<strong>Equilíbrio sofisticado:</strong> luminosidade frutada combinada a uma base amadeirada elegante.</li>
+<li>
+<strong>Versatilidade refinada:</strong> funciona em ocasiões especiais, eventos e momentos em que o estilo precisa falar.</li>
+<li>
+<strong>Concentração Extrait:</strong> oferece uma experiência intensa e envolvente na pele.</li>
+</ul><h3>Uma assinatura que abre portas</h3><p>Hacivat tem a energia de uma primeira impressão perfeita: seguro, elegante e impossível de ignorar. É uma fragrância para vestir quando você quer transformar presença em memória.</p><p><strong>Conteúdo:</strong> 100 ml<br><strong>Concentração:</strong> Extrait de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Extrait de Parfum</s:tag>
+    <s:tag>Hacivat</s:tag>
+    <s:tag>Nishane</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419637780697</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1899.00</s:price>
+      <s:sku>haci</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419637682393</id>
+    <published>2026-11-16T11:19:34-03:00</published>
+    <updated>2026-11-16T11:19:34-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/nishane-ani-extrait-de-parfum-100-ml"/>
+    <title>Nishane – Ani Extrait de Parfum 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT5deout.de2026_14_46_10-5.png?v=1794822818"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            2100.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Nishane Ani, calor e elegância em uma composição inesquecível</h2><p>O <strong>Nishane Ani Extrait de Parfum 100 ml</strong> revela uma faceta envolvente e sofisticada da perfumaria de nicho. Sua assinatura combina sensação acolhedora, riqueza olfativa e uma presença que evolui com charme na pele.</p><h3>Uma experiência olfativa envolvente</h3><ul>
+<li>
+<strong>Perfil quente e refinado:</strong> uma fragrância de personalidade, criada para quem aprecia profundidade e acabamento.</li>
+<li>
+<strong>Atmosfera elegante:</strong> transmite conforto, presença e sofisticação em cada borrifada.</li>
+<li>
+<strong>Versatilidade com impacto:</strong> acompanha encontros, noites especiais e momentos em que você quer deixar uma impressão duradoura.</li>
+<li>
+<strong>Concentração Extrait:</strong> uma experiência intensa e expressiva para a pele.</li>
+</ul><h3>Uma história que permanece na pele</h3><p>Ani tem o encanto de uma viagem ao entardecer: começa envolvente, ganha textura com o tempo e permanece como uma lembrança quente e elegante. Uma assinatura para quem prefere ser reconhecido pelo bom gosto, não pelo excesso.</p><p><strong>Conteúdo:</strong> 100 ml<br><strong>Concentração:</strong> Extrait de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Ani</s:tag>
+    <s:tag>Extrait de Parfum</s:tag>
+    <s:tag>Nishane</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419637682393</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">2100.00</s:price>
+      <s:sku>anii</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419638304985</id>
+    <published>2026-11-16T11:19:33-03:00</published>
+    <updated>2026-11-16T11:19:33-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/xerjoff-erbagold-edp-100-ml"/>
+    <title>Xerjoff – Erba Gold EDP 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/2E27686B-BA08-44EB-AE38-6BF3218894F8.png?v=1794822827"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            1679.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Xerjoff Erba Gold, exuberância dourada e sofisticação radiante</h2><p>O <strong>Xerjoff Erba Gold EDP 100 ml</strong> apresenta uma assinatura luxuosa, luminosa e envolvente. Uma fragrância de nicho para quem aprecia o lado mais exuberante da perfumaria, com presença elegante e sensação de exclusividade.</p><h3>Uma presença que ilumina</h3><ul>
+<li>
+<strong>Perfil radiante:</strong> uma composição vibrante, sofisticada e cheia de brilho.</li>
+<li>
+<strong>Atmosfera luxuosa:</strong> transmite opulência com um acabamento moderno e elegante.</li>
+<li>
+<strong>Assinatura marcante:</strong> ideal para ocasiões em que o perfume precisa acompanhar uma presença forte.</li>
+<li>
+<strong>Frasco de 100 ml:</strong> uma experiência completa para o seu ritual de perfumação.</li>
+</ul><h3>O luxo de ser memorável</h3><p>Erba Gold tem a energia de uma noite especial, quando tudo parece mais intenso e cada detalhe importa. É uma fragrância para vestir confiança, celebrar conquistas e deixar um rastro dourado por onde passar.</p><p><strong>Conteúdo:</strong> 100 ml<br><strong>Concentração:</strong> Eau de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Erba Gold</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:tag>Xerjoff</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419638304985</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1679.00</s:price>
+      <s:sku>erbagold</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419638206681</id>
+    <published>2026-11-16T11:19:33-03:00</published>
+    <updated>2026-11-16T11:19:33-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/xerjoff-renaissance-1861-edp-100-ml"/>
+    <title>Xerjoff – Renaissance 1861 EDP 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT5deout.de2026_14_50_29-6.png?v=1794822825"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            1719.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Xerjoff Renaissance 1861, frescor italiano com acabamento precioso</h2><p>O <strong>Xerjoff Renaissance 1861 EDP 100 ml</strong> celebra a elegância luminosa da perfumaria de nicho. Sua proposta fresca, refinada e vibrante combina leveza e sofisticação para criar uma assinatura limpa, distinta e cheia de estilo.</p><h3>Uma fragrância de elegância natural</h3><ul>
+<li>
+<strong>Perfil fresco e sofisticado:</strong> ideal para quem busca luminosidade com acabamento premium.</li>
+<li>
+<strong>Presença refinada:</strong> transmite cuidado, energia e bom gosto sem exageros.</li>
+<li>
+<strong>Versatilidade:</strong> acompanha dias ensolarados, compromissos e ocasiões especiais.</li>
+<li>
+<strong>Frasco de 100 ml:</strong> volume completo para tornar o perfume parte da rotina.</li>
+</ul><h3>Leveza que deixa rastro</h3><p>Renaissance 1861 tem a sensação de uma manhã italiana clara, quando o ar parece mais limpo e cada detalhe ganha brilho. Uma escolha para vestir frescor com a assinatura luxuosa da Xerjoff.</p><p><strong>Conteúdo:</strong> 100 ml<br><strong>Concentração:</strong> Eau de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:tag>Renaissance 1861</s:tag>
+    <s:tag>Xerjoff</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419638206681</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1719.00</s:price>
+      <s:sku>renai</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419638108377</id>
+    <published>2026-11-16T11:19:33-03:00</published>
+    <updated>2026-11-16T11:19:33-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/xerjoff-naxos-edp-100-ml"/>
+    <title>Xerjoff – Naxos EDP 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/magnific__redimensione-essa-imagem-para-o-tamanho-45__12893.jpg?v=1794822822"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            1759.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Xerjoff Naxos, luxo mediterrâneo em uma assinatura inesquecível</h2><p>O <strong>Xerjoff Naxos EDP 100 ml</strong> traduz a exuberância da perfumaria de nicho com uma composição calorosa, elegante e envolvente. É uma fragrância que combina energia luminosa, riqueza aromática e um acabamento luxuoso para quem aprecia presença com sofisticação.</p><h3>O que torna Naxos especial?</h3><ul>
+<li>
+<strong>Perfil elegante e envolvente:</strong> uma assinatura rica, confortável e marcante.</li>
+<li>
+<strong>Atmosfera mediterrânea:</strong> transmite calor, luminosidade e prazer em cada etapa da evolução.</li>
+<li>
+<strong>Presença sofisticada:</strong> ideal para noites, encontros e ocasiões especiais.</li>
+<li>
+<strong>Frasco de 100 ml:</strong> uma escolha completa para incorporar o perfume ao seu ritual.</li>
+</ul><h3>Uma viagem sensorial</h3><p>Vestir Naxos é como entrar em uma sala iluminada ao entardecer, com madeira nobre, tecidos macios e uma energia acolhedora no ar. Uma fragrância feita para ser apreciada de perto e lembrada depois.</p><p><strong>Conteúdo:</strong> 100 ml<br><strong>Concentração:</strong> Eau de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Naxos</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:tag>Xerjoff</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419638108377</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1759.00</s:price>
+      <s:sku>naxos</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419638534361</id>
+    <published>2026-11-16T11:19:32-03:00</published>
+    <updated>2026-11-16T11:19:32-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/creed-aventus-edp-100-ml"/>
+    <title>Creed – Aventus EDP 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/creed_aventus_clean_4x5_010b65be-18d7-42ee-ac38-c5bb65f5f41a.jpg?v=1794822827"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            2890.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Creed Aventus, uma assinatura de conquista e sofisticação</h2><p>O <strong>Creed Aventus EDP 100 ml</strong> é uma referência da perfumaria de nicho para quem busca presença, elegância e personalidade. Sua proposta marcante combina energia, refinamento e um ar confiante que acompanha momentos importantes.</p><h3>Por que Aventus se tornou uma assinatura?</h3><ul>
+<li>
+<strong>Perfil sofisticado:</strong> uma fragrância de presença, criada para transmitir confiança e distinção.</li>
+<li>
+<strong>Elegância versátil:</strong> acompanha reuniões, celebrações, encontros e ocasiões especiais.</li>
+<li>
+<strong>Identidade marcante:</strong> deixa uma impressão refinada sem depender de excessos.</li>
+<li>
+<strong>Frasco de 100 ml:</strong> tamanho completo para quem quer incorporar essa assinatura ao estilo pessoal.</li>
+</ul><h3>Perfume para escrever sua própria história</h3><p>Aventus tem o espírito de uma conquista bem celebrada: começa com confiança, ganha profundidade e permanece como uma lembrança de presença. É uma fragrância para usar quando o momento pede algo à altura.</p><p><strong>Conteúdo:</strong> 100 ml<br><strong>Concentração:</strong> Eau de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Aventus</s:tag>
+    <s:tag>Creed</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419638534361</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">2890.00</s:price>
+      <s:sku>aven</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419638436057</id>
+    <published>2026-11-16T11:19:32-03:00</published>
+    <updated>2026-11-16T11:19:32-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/xerjoff-torino-21"/>
+    <title>Xerjoff – Torino 21</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT5deout.de2026_14_50_19-1.png?v=1794822826"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            1700.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Xerjoff Torino 21, frescor esportivo com acabamento de luxo</h2><p>O <strong>Xerjoff Torino 21</strong> traduz movimento, energia e sofisticação em uma fragrância de nicho luminosa e elegante. Uma escolha para quem aprecia frescor com personalidade, sem abrir mão do acabamento refinado da Xerjoff.</p><h3>Frescor com assinatura premium</h3><ul>
+<li>
+<strong>Perfil vibrante:</strong> uma fragrância leve, energética e marcante na medida certa.</li>
+<li>
+<strong>Sensação revigorante:</strong> ideal para acompanhar dias ativos e momentos ao ar livre.</li>
+<li>
+<strong>Elegância esportiva:</strong> une dinamismo e sofisticação em uma assinatura contemporânea.</li>
+<li>
+<strong>Uso versátil:</strong> perfeita para rotina, viagens e ocasiões em que o frescor precisa durar.</li>
+</ul><h3>O perfume de um dia em movimento</h3><p>Torino 21 tem o espírito de uma manhã clara, uma quadra bem cuidada e a energia de quem começa o dia com tudo no lugar. Uma fragrância para vestir vitalidade com bom gosto.</p><p><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:tag>Torino 21</s:tag>
+    <s:tag>Xerjoff</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419638436057</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1700.00</s:price>
+      <s:sku>torino</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419638730969</id>
+    <published>2026-11-16T11:19:30-03:00</published>
+    <updated>2026-11-16T11:19:30-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/carolina-herrera-la-bomba-feminino-edp-80-ml"/>
+    <title>Carolina Herrera – La Bomba Feminino EDP 80 ml</title>
+    <s:type>Perfume importado feminino</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/9d0a9465-7572-46cd-9eab-e413887647d6.png?v=1794822830"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume importado feminino<br>
+        <strong>Preço: </strong>
+            990.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Carolina Herrera La Bomba, feminilidade vibrante e irresistível</h2><p>O <strong>Carolina Herrera La Bomba Feminino Eau de Parfum 80 ml</strong> traduz uma feminilidade alegre, luminosa e cheia de atitude. Uma fragrância para quem gosta de entrar em cena com charme, energia e uma assinatura olfativa que não passa despercebida.</p><h3>Uma fragrância feita para brilhar</h3><ul>
+<li>
+<strong>Perfil feminino e envolvente:</strong> uma presença alegre, moderna e sofisticada.</li>
+<li>
+<strong>Personalidade marcante:</strong> ideal para expressar confiança e estilo em momentos especiais.</li>
+<li>
+<strong>Versatilidade:</strong> acompanha encontros, celebrações e noites em que você quer se sentir inesquecível.</li>
+<li>
+<strong>Frasco de 80 ml:</strong> volume completo para fazer da fragrância parte do seu ritual.</li>
+</ul><h3>O seu momento de protagonismo</h3><p>La Bomba é como escolher um look que muda a postura: a fragrância chega, envolve e deixa tudo mais vibrante. Uma assinatura para celebrar sua presença e transformar cada ocasião em uma lembrança bonita.</p><p><strong>Conteúdo:</strong> 80 ml<br><strong>Concentração:</strong> Eau de Parfum<br><strong>Categoria:</strong> Perfume importado feminino</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>80 ml</s:tag>
+    <s:tag>Carolina Herrera</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>La Bomba</s:tag>
+    <s:tag>Perfume importado feminino</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419638730969</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">990.00</s:price>
+      <s:sku>bomba80</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419638599897</id>
+    <published>2026-11-16T11:19:30-03:00</published>
+    <updated>2026-11-16T11:19:30-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/creed-aventus-absolu-edp-100-ml"/>
+    <title>Creed – Aventus Absolu EDP 100 ml</title>
+    <s:type>Perfume de nicho</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/creed_absolu_aventus_clean_4x5_28bbd04b-e51c-4adb-b0f6-71266fccbd30.jpg?v=1794822829"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume de nicho<br>
+        <strong>Preço: </strong>
+            3800.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Creed Aventus Absolu, intensidade luxuosa em sua forma mais marcante</h2><p>O <strong>Creed Aventus Absolu EDP 100 ml</strong> eleva a assinatura Aventus a uma experiência mais intensa, profunda e envolvente. Uma criação de nicho para quem procura presença excepcional, acabamento sofisticado e uma fragrância à altura de ocasiões memoráveis.</p><h3>Uma interpretação de alta presença</h3><ul>
+<li>
+<strong>Perfil intenso e refinado:</strong> uma fragrância expressiva, elegante e cheia de personalidade.</li>
+<li>
+<strong>Profundidade sofisticada:</strong> entrega uma sensação envolvente, luxuosa e cuidadosamente construída.</li>
+<li>
+<strong>Para momentos especiais:</strong> ideal para celebrações, noites e ocasiões em que cada detalhe importa.</li>
+<li>
+<strong>Frasco de 100 ml:</strong> volume completo para quem deseja ter essa assinatura na coleção.</li>
+</ul><h3>Quando o momento pede algo extraordinário</h3><p>Aventus Absolu tem a presença de uma conquista rara: chega com força, evolui com elegância e permanece como uma lembrança marcante. Um perfume para vestir confiança e transformar uma ocasião em história.</p><p><strong>Conteúdo:</strong> 100 ml<br><strong>Concentração:</strong> Eau de Parfum<br><strong>Categoria:</strong> Perfume de nicho</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Aventus Absolu</s:tag>
+    <s:tag>Creed</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Perfume de nicho</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419638599897</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">3800.00</s:price>
+      <s:sku>absolu</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419639091417</id>
+    <published>2026-11-16T11:19:29-03:00</published>
+    <updated>2026-11-16T11:19:29-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/carolina-herrera-good-girl-blush-edp-feminino-80-ml"/>
+    <title>Carolina Herrera – Good Girl Blush EDP Feminino 150ml</title>
+    <s:type>Perfume importado feminino</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT1deout.de2026_15_56_02-5.png?v=1794822834"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume importado feminino<br>
+        <strong>Preço: </strong>
+            1199.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Carolina Herrera Good Girl Blush, uma nova faceta da feminilidade</h2><p>O <strong>Carolina Herrera Good Girl Blush EDP Feminino 80 ml</strong> revela uma interpretação delicada, luminosa e romântica da icônica família Good Girl. Uma fragrância envolvente para mulheres que combinam suavidade, confiança e personalidade.</p><p>Com seu frasco elegante e sua presença sofisticada, Good Girl Blush acompanha momentos em que você deseja transmitir charme e leveza sem abrir mão de uma assinatura marcante. É o perfume que transforma um gesto simples em uma experiência especial.</p><h3>Por que escolher o Good Girl Blush?</h3><ul>
+<li>
+<strong>Feminilidade luminosa:</strong> uma fragrância delicada e envolvente para valorizar seu estilo.</li>
+<li>
+<strong>Elegância contemporânea:</strong> ideal para mulheres que preferem uma presença sofisticada e versátil.</li>
+<li>
+<strong>Assinatura Carolina Herrera:</strong> o glamour da marca em uma versão romântica e cheia de charme.</li>
+<li>
+<strong>Volume de 80 ml:</strong> apresentação generosa para aproveitar a fragrância em diversas ocasiões.</li>
+</ul><h3>Leveza que deixa lembrança</h3><p>Good Girl Blush é o toque final antes de um encontro, um almoço especial ou uma celebração. Na pele, ele cria uma aura delicada e confiante, como um sorriso que permanece na memória.</p><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Carolina Herrera</li>
+<li>
+<strong>Fragrância:</strong> Good Girl Blush</li>
+<li>
+<strong>Gênero:</strong> Feminino</li>
+<li>
+<strong>Concentração:</strong> Eau de Parfum</li>
+<li>
+<strong>Volume:</strong> 80 ml</li>
+<li>
+<strong>Categoria:</strong> Perfume importado feminino</li>
+</ul><p><strong>Uma expressão delicada, elegante e inesquecível da mulher Carolina Herrera.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>80 ml</s:tag>
+    <s:tag>Carolina Herrera</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Good Girl Blush</s:tag>
+    <s:tag>Perfume importado feminino</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419639091417</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1199.00</s:price>
+      <s:sku>blush150</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419638993113</id>
+    <published>2026-11-16T11:19:29-03:00</published>
+    <updated>2026-11-16T11:19:29-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/carolina-herrera-good-girl-edp-feminino-150-ml"/>
+    <title>Carolina Herrera – Good Girl EDP Feminino 150 ml</title>
+    <s:type>Perfume importado feminino</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT1deout.de2026_15_56_00-3.png?v=1794822833"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume importado feminino<br>
+        <strong>Preço: </strong>
+            1059.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Carolina Herrera Good Girl, a combinação marcante de elegância e atitude</h2><p>O <strong>Carolina Herrera Good Girl EDP Feminino 150 ml</strong> é uma fragrância icônica para mulheres que abraçam sua personalidade, sua força e sua feminilidade. Com o estilo sofisticado da Carolina Herrera, ele transforma o perfume em uma verdadeira declaração de presença.</p><p>Seu frasco marcante representa uma mulher que não precisa escolher entre delicadeza e atitude. Good Girl acompanha momentos especiais com uma aura envolvente, elegante e inesquecível, valorizando cada detalhe do visual e da personalidade de quem usa.</p><h3>Por que escolher o Good Girl?</h3><ul>
+<li>
+<strong>Personalidade marcante:</strong> uma fragrância para mulheres confiantes, autênticas e cheias de estilo.</li>
+<li>
+<strong>Elegância icônica:</strong> o design e a assinatura Carolina Herrera fazem do produto uma peça de destaque na coleção.</li>
+<li>
+<strong>Presença envolvente:</strong> ideal para encontros, eventos, celebrações e ocasiões especiais.</li>
+<li>
+<strong>Volume de 150 ml:</strong> uma apresentação generosa para aproveitar por mais tempo essa fragrância desejada.</li>
+</ul><h3>Uma fragrância para revelar todos os seus lados</h3><p>Usar o Good Girl é celebrar a dualidade que torna cada mulher única. O perfume acompanha a pele com sofisticação e atitude, criando uma impressão memorável e completando o estilo com confiança.</p><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Carolina Herrera</li>
+<li>
+<strong>Fragrância:</strong> Good Girl</li>
+<li>
+<strong>Gênero:</strong> Feminino</li>
+<li>
+<strong>Concentração:</strong> Eau de Parfum</li>
+<li>
+<strong>Volume:</strong> 150 ml</li>
+<li>
+<strong>Categoria:</strong> Perfume importado feminino</li>
+</ul><p><strong>Uma fragrância icônica para mulheres que transformam sua personalidade em presença.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>150 ml</s:tag>
+    <s:tag>Carolina Herrera</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Good Girl</s:tag>
+    <s:tag>Perfume importado feminino</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419638993113</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">1059.00</s:price>
+      <s:sku>girl150</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419638894809</id>
+    <published>2026-11-16T11:19:29-03:00</published>
+    <updated>2026-11-16T11:19:29-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/carolina-herrera-212-vip-rose-125-ml"/>
+    <title>Carolina Herrera – 212 VIP Rosé 125 ml</title>
+    <s:type>Perfume importado feminino</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ad6182e7-c3ef-41a6-906d-1611270d22c4.png?v=1794822832"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume importado feminino<br>
+        <strong>Preço: </strong>
+            939.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Carolina Herrera 212 VIP Rosé, elegância vibrante para momentos especiais</h2><p>O <strong>Carolina Herrera 212 VIP Rosé 125 ml</strong> é uma fragrância feminina criada para mulheres que gostam de unir delicadeza, sofisticação e personalidade. Com o estilo moderno da Carolina Herrera, ele transforma a perfumação em uma verdadeira expressão de charme e confiança.</p><p>Seu perfil elegante combina perfeitamente com encontros, celebrações e ocasiões em que você deseja se destacar com naturalidade. O frasco de 125 ml oferece uma apresentação generosa para aproveitar por mais tempo uma fragrância que acompanha sua presença com leveza e encanto.</p><h3>Por que escolher o 212 VIP Rosé?</h3><ul>
+<li>
+<strong>Feminilidade contemporânea:</strong> uma fragrância elegante para mulheres que valorizam estilo e autenticidade.</li>
+<li>
+<strong>Presença sofisticada:</strong> ideal para ocasiões especiais, eventos e momentos de celebração.</li>
+<li>
+<strong>Versatilidade:</strong> combina com a rotina e também com situações em que você deseja deixar uma impressão memorável.</li>
+<li>
+<strong>Volume generoso:</strong> frasco de 125 ml para manter sua assinatura olfativa sempre por perto.</li>
+</ul><h3>Um convite para celebrar</h3><p>Vestir o 212 VIP Rosé é entrar em um clima de elegância descontraída e confiança. A fragrância completa o visual com uma aura feminina e envolvente, perfeita para quem gosta de ser lembrada pelo bom gosto e pela presença.</p><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Carolina Herrera</li>
+<li>
+<strong>Fragrância:</strong> 212 VIP Rosé</li>
+<li>
+<strong>Gênero:</strong> Feminino</li>
+<li>
+<strong>Volume:</strong> 125 ml</li>
+<li>
+<strong>Categoria:</strong> Perfume importado feminino</li>
+</ul><p><strong>Uma fragrância elegante e vibrante para celebrar sua personalidade em grande estilo.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>125 ml</s:tag>
+    <s:tag>212 VIP Rosé</s:tag>
+    <s:tag>Carolina Herrera</s:tag>
+    <s:tag>Perfume importado feminino</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419638894809</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">939.00</s:price>
+      <s:sku>rose125</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419639288025</id>
+    <published>2026-11-16T11:19:28-03:00</published>
+    <updated>2026-11-16T11:19:28-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/carolina-herrera-212-vip-rose-body-spray-feminino-250-ml"/>
+    <title>Carolina Herrera – 212 VIP Rosé Body Spray Feminino 250 ml</title>
+    <s:type>Perfume importado feminino</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT1deout.de2026_16_20_50-5.png?v=1794822837"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume importado feminino<br>
+        <strong>Preço: </strong>
+            289.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Carolina Herrera 212 VIP Rosé Body Spray, frescor com atitude</h2><p>O <strong>Carolina Herrera 212 VIP Rosé Body Spray Feminino 250 ml</strong> combina a energia jovem e sofisticada da linha 212 VIP Rosé com a praticidade de um body spray. Uma escolha leve e perfumada para acompanhar a rotina com charme e personalidade.</p><p>Ideal para deixar a pele envolvida por uma sensação refrescante e feminina, ele combina com dias corridos, momentos descontraídos e aquela preparação rápida antes de sair. Um toque perfumado que traduz o espírito urbano e vibrante de Carolina Herrera.</p><h3>Por que escolher o 212 VIP Rosé Body Spray?</h3><ul>
+<li>
+<strong>Frescor prático:</strong> uma forma leve e conveniente de perfumar a pele ao longo do dia.</li>
+<li>
+<strong>Personalidade feminina:</strong> inspirado no estilo descontraído e sofisticado do 212 VIP Rosé.</li>
+<li>
+<strong>Uso versátil:</strong> perfeito para a rotina, momentos casuais e reaplicações.</li>
+<li>
+<strong>Volume de 250 ml:</strong> uma apresentação generosa para aproveitar por mais tempo.</li>
+</ul><h3>Seu toque perfumado para todos os dias</h3><p>O 212 VIP Rosé Body Spray é aquele produto que fica sempre à mão. Depois do banho, antes de sair ou durante o dia, ele renova a sensação de frescor e acrescenta um toque delicado ao seu estilo.</p><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Carolina Herrera</li>
+<li>
+<strong>Fragrância:</strong> 212 VIP Rosé</li>
+<li>
+<strong>Gênero:</strong> Feminino</li>
+<li>
+<strong>Tipo:</strong> Body Spray</li>
+<li>
+<strong>Volume:</strong> 250 ml</li>
+<li>
+<strong>Categoria:</strong> Perfume importado feminino</li>
+</ul><p><strong>Praticidade, frescor e a atitude vibrante de 212 VIP Rosé para sua rotina.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>212 VIP Rosé</s:tag>
+    <s:tag>250 ml</s:tag>
+    <s:tag>Body Spray</s:tag>
+    <s:tag>Carolina Herrera</s:tag>
+    <s:tag>Perfume importado feminino</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419639288025</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">289.00</s:price>
+      <s:sku>sprayrose</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419639156953</id>
+    <published>2026-11-16T11:19:28-03:00</published>
+    <updated>2026-11-16T11:19:28-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/carolina-herrera-very-good-girl-glam-edp-feminino-80-ml"/>
+    <title>Carolina Herrera – Very Good Girl Glam EDP Feminino 80 ml</title>
+    <s:type>Perfume importado feminino</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT1deout.de2026_15_55_56-1.png?v=1794822835"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume importado feminino<br>
+        <strong>Preço: </strong>
+            949.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Carolina Herrera Very Good Girl Glam, glamour em sua forma mais ousada</h2><p>O <strong>Carolina Herrera Very Good Girl Glam EDP Feminino 80 ml</strong> celebra a mulher que gosta de brilhar, surpreender e transformar sua presença em um momento inesquecível. Uma fragrância marcante, sofisticada e cheia de atitude.</p><p>Com o glamour característico de Carolina Herrera e um frasco que chama atenção, Very Good Girl Glam é feito para acompanhar noites especiais, festas e ocasiões em que o visual pede um toque extra de ousadia.</p><h3>Uma fragrância para quem nasceu para brilhar</h3><ul>
+<li>
+<strong>Glamour intenso:</strong> uma assinatura feminina para mulheres confiantes e expressivas.</li>
+<li>
+<strong>Personalidade ousada:</strong> ideal para criar uma presença marcante e inesquecível.</li>
+<li>
+<strong>Design deslumbrante:</strong> um frasco que se destaca na coleção e na penteadeira.</li>
+<li>
+<strong>Volume de 80 ml:</strong> apresentação generosa para aproveitar a fragrância em momentos especiais.</li>
+</ul><h3>O perfume do seu momento de destaque</h3><p>Very Good Girl Glam é aquele toque final antes de sair, quando tudo está pronto e você quer levar consigo uma aura de brilho, elegância e confiança. Uma fragrância feita para celebrar sua melhor versão.</p><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Carolina Herrera</li>
+<li>
+<strong>Fragrância:</strong> Very Good Girl Glam</li>
+<li>
+<strong>Gênero:</strong> Feminino</li>
+<li>
+<strong>Concentração:</strong> Eau de Parfum</li>
+<li>
+<strong>Volume:</strong> 80 ml</li>
+<li>
+<strong>Categoria:</strong> Perfume importado feminino</li>
+</ul><p><strong>Um perfume glamouroso para mulheres que fazem da presença uma celebração.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>80 ml</s:tag>
+    <s:tag>Carolina Herrera</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Perfume importado feminino</s:tag>
+    <s:tag>Very Good Girl Glam</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419639156953</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">949.00</s:price>
+      <s:sku>glam80</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419639550169</id>
+    <published>2026-11-16T11:19:27-03:00</published>
+    <updated>2026-11-16T11:19:27-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/dolce-gabbana-light-blue-edt-100-ml"/>
+    <title>Dolce &amp; Gabbana – Light Blue EDT 100 ml</title>
+    <s:type>Perfume importado feminino</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT1deout.de2026_16_20_48-3.png?v=1794822840"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume importado feminino<br>
+        <strong>Preço: </strong>
+            749.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Dolce &amp; Gabbana Light Blue EDT 100 ml</h2><p>O <strong>Dolce &amp; Gabbana Light Blue EDT 100 ml</strong> traduz a leveza do verão italiano em uma fragrância feminina fresca, luminosa e elegante. Com uma proposta descontraída, refinada e fácil de usar, é perfeito para quem busca uma assinatura olfativa que transmite vitalidade, cuidado e naturalidade.</p><p>Seu estilo combina com dias ensolarados, momentos ao ar livre e ocasiões em que você deseja sentir a pele perfumada com frescor sofisticado. Uma escolha clássica e versátil para acompanhar a rotina com charme, sem perder a personalidade.</p><h3>Por que escolher o Light Blue?</h3><ul>
+<li>
+<strong>Frescor luminoso:</strong> ideal para trazer sensação de leveza e energia ao longo do dia.</li>
+<li>
+<strong>Elegância descontraída:</strong> uma fragrância feminina que une simplicidade, qualidade e sofisticação.</li>
+<li>
+<strong>Versatilidade:</strong> combina com trabalho, passeios, viagens, encontros e dias quentes.</li>
+<li>
+<strong>Volume de 100 ml:</strong> uma apresentação generosa para aproveitar sua fragrância favorita por mais tempo.</li>
+</ul><h3>Uma sensação de verão na pele</h3><p>Usar o Light Blue é levar consigo uma atmosfera ensolarada e leve. A fragrância acompanha cada movimento com frescor e delicadeza, como uma brisa mediterrânea que completa o visual e deixa uma impressão limpa, agradável e memorável.</p><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Dolce &amp; Gabbana</li>
+<li>
+<strong>Fragrância:</strong> Light Blue</li>
+<li>
+<strong>Concentração:</strong> Eau de Toilette</li>
+<li>
+<strong>Gênero:</strong> Feminino</li>
+<li>
+<strong>Volume:</strong> 100 ml</li>
+<li>
+<strong>Categoria:</strong> Perfume importado feminino</li>
+<li>
+<strong>Fabricante:</strong> Sartori Perfumes</li>
+</ul><p><strong>Uma fragrância fresca, elegante e versátil para iluminar todos os dias.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Dolce &amp; Gabbana</s:tag>
+    <s:tag>Eau de Toilette</s:tag>
+    <s:tag>Light Blue</s:tag>
+    <s:tag>Perfume importado feminino</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419639550169</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">749.00</s:price>
+      <s:sku>light100</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419639484633</id>
+    <published>2026-11-16T11:19:27-03:00</published>
+    <updated>2026-11-16T11:19:27-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/carolina-herrera-212-vip-men-edp-masculino-100-ml"/>
+    <title>Carolina Herrera – 212 VIP Men EDP Masculino 100 ml</title>
+    <s:type>Perfume importado masculino</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT1deout.de2026_17_04_35-3_08c39b5b-e7ca-4b36-821a-cd68df8a8d12.png?v=1794822839"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume importado masculino<br>
+        <strong>Preço: </strong>
+            620.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Carolina Herrera 212 VIP Men, sofisticação para todos os momentos</h2><p>O <strong>Carolina Herrera 212 VIP Men EDP Masculino 100 ml</strong> é uma fragrância urbana e marcante para homens que vivem com confiança, estilo e personalidade. Sua assinatura combina com encontros, eventos e ocasiões especiais.</p><p>212 VIP Men completa o visual com uma aura envolvente e sofisticada. É o perfume escolhido por quem gosta de aproveitar a cidade, estar entre pessoas e deixar uma impressão autêntica.</p><h3>Destaques</h3><ul>
+<li>
+<strong>Presença masculina:</strong> uma fragrância para homens confiantes e autênticos.</li>
+<li>
+<strong>Estilo urbano:</strong> traduz a energia vibrante da linha 212 VIP.</li>
+<li>
+<strong>Versatilidade:</strong> ideal para o dia a dia, encontros e eventos.</li>
+<li>
+<strong>Volume de 100 ml:</strong> apresentação clássica para aproveitar a fragrância em diferentes ocasiões.</li>
+</ul><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Carolina Herrera</li>
+<li>
+<strong>Fragrância:</strong> 212 VIP Men</li>
+<li>
+<strong>Gênero:</strong> Masculino</li>
+<li>
+<strong>Concentração:</strong> Eau de Parfum</li>
+<li>
+<strong>Volume:</strong> 100 ml</li>
+<li>
+<strong>Categoria:</strong> Perfume importado masculino</li>
+</ul><p><strong>Uma assinatura masculina urbana, elegante e cheia de personalidade.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>212 VIP Men</s:tag>
+    <s:tag>Carolina Herrera</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Perfume importado masculino</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419639484633</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">620.00</s:price>
+      <s:sku>men100</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419639779545</id>
+    <published>2026-11-16T11:19:26-03:00</published>
+    <updated>2026-11-16T11:19:26-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/dolce-gabbana-light-blue-capri-in-love-edp-100-ml"/>
+    <title>Dolce &amp; Gabbana – Light Blue Capri In Love EDP 100 ml</title>
+    <s:type>Perfume importado feminino</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT1deout.de2026_17_18_29-1.png?v=1794822842"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume importado feminino<br>
+        <strong>Preço: </strong>
+            980.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Dolce &amp; Gabbana Light Blue Capri In Love EDP 100 ml</h2><p>O <strong>Dolce &amp; Gabbana Light Blue Capri In Love Eau de Parfum 100 ml</strong> é uma fragrância feminina luminosa, elegante e envolvente, inspirada pela atmosfera ensolarada e sofisticada da ilha de Capri. Sua proposta combina frescor, charme e uma presença refinada para quem gosta de perfumes que iluminam a pele.</p><p>Com uma personalidade versátil e marcante, Capri In Love acompanha dias especiais, encontros e momentos em que você deseja transmitir leveza com sofisticação. É uma escolha especial para quem valoriza fragrâncias femininas com estilo mediterrâneo e acabamento premium.</p><h3>Por que escolher o Capri In Love?</h3><ul>
+<li>
+<strong>Frescor sofisticado:</strong> uma fragrância luminosa para trazer energia e elegância ao visual.</li>
+<li>
+<strong>Atmosfera mediterrânea:</strong> evoca dias ensolarados, liberdade e o charme italiano.</li>
+<li>
+<strong>Versatilidade:</strong> combina com a rotina, viagens, encontros e ocasiões especiais.</li>
+<li>
+<strong>Volume de 100 ml:</strong> uma apresentação generosa para aproveitar a fragrância por mais tempo.</li>
+</ul><h3>Uma viagem luminosa na pele</h3><p>Usar Capri In Love é transformar o perfume em uma pequena viagem sensorial. A fragrância envolve a pele com leveza e sofisticação, como uma brisa quente do Mediterrâneo que completa o estilo e deixa uma impressão elegante.</p><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Dolce &amp; Gabbana</li>
+<li>
+<strong>Fragrância:</strong> Light Blue Capri In Love</li>
+<li>
+<strong>Concentração:</strong> Eau de Parfum</li>
+<li>
+<strong>Gênero:</strong> Feminino</li>
+<li>
+<strong>Volume:</strong> 100 ml</li>
+<li>
+<strong>Categoria:</strong> Perfume importado feminino</li>
+<li>
+<strong>Fabricante:</strong> Sartori Perfumes</li>
+</ul><p><strong>Uma fragrância feminina, luminosa e sofisticada para viver cada momento com frescor e elegância.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Dolce &amp; Gabbana</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Light Blue Capri In Love</s:tag>
+    <s:tag>Perfume importado feminino</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419639779545</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">980.00</s:price>
+      <s:sku>caprifem100</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.evocencia.com/products/10419639648473</id>
+    <published>2026-11-16T11:19:26-03:00</published>
+    <updated>2026-11-16T11:19:26-03:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.evocencia.com/products/dolce-gabbana-devotion-edp-100-ml"/>
+    <title>Dolce &amp; Gabbana – Devotion EDP 100 ml</title>
+    <s:type>Perfume importado feminino</s:type>
+    <s:vendor>Sartori Perfumes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0665/0537/5961/files/ImagemdoChatGPT1deout.de2026_16_20_52-7.png?v=1794822841"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Fornecedor: </strong>Sartori Perfumes<br>
+        <strong>Tipo: </strong>Perfume importado feminino<br>
+        <strong>Preço: </strong>
+            915.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>Dolce &amp; Gabbana Devotion EDP 100 ml</h2><p>O <strong>Dolce &amp; Gabbana Devotion Eau de Parfum 100 ml</strong> é uma fragrância feminina romântica, envolvente e sofisticada, criada para celebrar a paixão, a personalidade e os momentos que ficam na memória. Sua presença traduz o lado mais caloroso e elegante da perfumaria italiana.</p><p>Com uma aura marcante e acolhedora, Devotion acompanha encontros, celebrações e ocasiões especiais com charme e feminilidade. É uma escolha para quem gosta de perfumes que envolvem a pele e expressam sentimento, confiança e bom gosto.</p><h3>Por que escolher o Devotion?</h3><ul>
+<li>
+<strong>Feminilidade envolvente:</strong> uma fragrância elegante para quem aprecia presença e sofisticação.</li>
+<li>
+<strong>Personalidade romântica:</strong> ideal para transformar o perfume em uma extensão do seu estilo.</li>
+<li>
+<strong>Versatilidade especial:</strong> combina com encontros, noites e momentos importantes.</li>
+<li>
+<strong>Volume de 100 ml:</strong> uma apresentação generosa para aproveitar a fragrância por mais tempo.</li>
+</ul><h3>Uma celebração de estilo e emoção</h3><p>Usar Devotion é criar um momento só seu. A fragrância envolve a pele com calor e elegância, deixando uma impressão marcante e delicada, como uma lembrança bonita que permanece depois do encontro.</p><h3>Detalhes do produto</h3><ul>
+<li>
+<strong>Marca:</strong> Dolce &amp; Gabbana</li>
+<li>
+<strong>Fragrância:</strong> Devotion</li>
+<li>
+<strong>Concentração:</strong> Eau de Parfum</li>
+<li>
+<strong>Gênero:</strong> Feminino</li>
+<li>
+<strong>Volume:</strong> 100 ml</li>
+<li>
+<strong>Categoria:</strong> Perfume importado feminino</li>
+<li>
+<strong>Fabricante:</strong> Sartori Perfumes</li>
+</ul><p><strong>Uma fragrância feminina, romântica e sofisticada para celebrar sua presença.</strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>100 ml</s:tag>
+    <s:tag>Devotion</s:tag>
+    <s:tag>Dolce &amp; Gabbana</s:tag>
+    <s:tag>Eau de Parfum</s:tag>
+    <s:tag>Perfume importado feminino</s:tag>
+    <s:variant>
+      <id>https://www.evocencia.com/products/10419639648473</id>
+      <title>Default Title</title>
+      <s:price currency="BRL">915.00</s:price>
+      <s:sku>devo100</s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+</feed>

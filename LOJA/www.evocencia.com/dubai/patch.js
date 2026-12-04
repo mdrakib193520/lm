@@ -1,0 +1,275 @@
+(function () {
+  var KEY = 'de_cart_v1';
+  var catalogPromise = null;
+  var catalogCache = null;
+
+  var st = document.createElement('style');
+  st.textContent = '.yampi-loader,#yampi-loader{display:none!important}';
+  document.head.appendChild(st);
+  var el = document.querySelector('.yampi-loader');
+  if (el) el.style.display = 'none';
+
+  document.querySelectorAll('img').forEach(function (im) {
+    var s = (im.getAttribute('src') || '') + ' ' + (im.getAttribute('srcset') || '');
+    if (im.classList.contains('header__logo-image') || s.indexOf('048b8a20-c720-4015') >= 0) {
+      im.removeAttribute('srcset');
+      im.src = '/dubai/logo_header.png?v=dubai2';
+      im.alt = 'Dubai Essence';
+    } else if (s.indexOf('evocencia_logo_branca') >= 0) {
+      im.removeAttribute('srcset');
+      im.src = '/dubai/logo_footer.png?v=dubai2';
+      im.alt = 'Dubai Essence';
+    }
+  });
+  document.querySelectorAll('.text-with-icons__content p').forEach(function (p) {
+    if (/boleto/i.test(p.textContent)) p.textContent = 'Aceitamos Pix e Cartão de Crédito.';
+  });
+
+  function loadCatalog() {
+    if (catalogCache) return Promise.resolve(catalogCache);
+    if (!catalogPromise) {
+      catalogPromise = origFetch('/dubai/catalog.json')
+        .then(function (r) { return r.json(); })
+        .then(function (j) { catalogCache = j; return j; })
+        .catch(function () { return {}; });
+    }
+    return catalogPromise;
+  }
+
+  function readRaw() {
+    try { return JSON.parse(localStorage.getItem(KEY) || '[]') || []; } catch (e) { return []; }
+  }
+  function saveRaw(arr) {
+    try { localStorage.setItem(KEY, JSON.stringify(arr)); } catch (e) {}
+    updateBadges(arr);
+  }
+  function updateBadges(arr) {
+    var count = (arr || readRaw()).reduce(function (s, x) { return s + (x.quantity || 0); }, 0);
+    document.querySelectorAll('.header__cart-count,.cart-count').forEach(function (n) { n.textContent = count; });
+  }
+
+  function buildCart(cat) {
+    var raw = readRaw();
+    var items = [];
+    raw.forEach(function (l) {
+      var b = cat[String(l.variant_id)];
+      if (!b) return;
+      items.push({
+        id: b.id, variant_id: b.id, product_id: b.product_id, sku: b.sku || '',
+        title: b.title, product_title: b.title, variant_title: null,
+        price: b.price, original_price: b.price, final_price: b.price,
+        quantity: l.quantity,
+        line_price: b.price * l.quantity, original_line_price: b.price * l.quantity, final_line_price: b.price * l.quantity,
+        url: b.url, image: b.image, featured_image: { url: b.image, alt: b.title },
+        key: String(b.id) + ':de', properties: {}, discounts: [], total_discount: 0,
+        requires_shipping: true, vendor: 'Dubai Essence'
+      });
+    });
+    var total = items.reduce(function (s, i) { return s + i.line_price; }, 0);
+    var count = items.reduce(function (s, i) { return s + i.quantity; }, 0);
+    updateBadges(raw);
+    return {
+      token: 'dubai-essence', note: '', attributes: {},
+      original_total_price: total, total_price: total, total_discount: 0,
+      item_count: count, items: items, requires_shipping: true, currency: 'BRL',
+      items_subtotal_price: total, cart_level_discount_applications: []
+    };
+  }
+
+  function parsePayload(body) {
+    if (!body) return {};
+    if (typeof FormData !== 'undefined' && body instanceof FormData) {
+      var o = {};
+      body.forEach(function (v, k) { o[k] = v; });
+      return o;
+    }
+    if (typeof URLSearchParams !== 'undefined' && body instanceof URLSearchParams) {
+      var u = {};
+      body.forEach(function (v, k) { u[k] = v; });
+      return u;
+    }
+    if (typeof body === 'string') {
+      try { return JSON.parse(body); } catch (e) {}
+      var p = new URLSearchParams(body);
+      var out = {};
+      p.forEach(function (v, k) { out[k] = v; });
+      return out;
+    }
+    return body;
+  }
+
+  function handleCartApi(pathname, body) {
+    return loadCatalog().then(function (cat) {
+      if (pathname === '/cart.js' || pathname === '/cart.json') {
+        return { status: 200, data: buildCart(cat) };
+      }
+      var b = parsePayload(body);
+      if (pathname === '/cart/clear.js') {
+        saveRaw([]);
+        return { status: 200, data: buildCart(cat) };
+      }
+      if (pathname === '/cart/add.js') {
+        var list = Array.isArray(b.items) ? b.items : [b];
+        var raw = readRaw();
+        var lastId = null;
+        list.forEach(function (it) {
+          var id = Number(it.id || it.variant_id);
+          var qty = Math.max(1, parseInt(it.quantity, 10) || 1);
+          if (!cat[String(id)]) return;
+          var ex = raw.find(function (x) { return Number(x.variant_id) === id; });
+          if (ex) ex.quantity += qty; else raw.push({ variant_id: id, quantity: qty });
+          lastId = id;
+        });
+        if (!lastId) {
+          return { status: 422, data: { status: 422, message: 'Cannot find variant', description: 'Produto não encontrado' } };
+        }
+        saveRaw(raw);
+        var cart = buildCart(cat);
+        var item = cart.items.find(function (i) { return i.variant_id === lastId; }) || cart.items[0];
+        return { status: 200, data: item };
+      }
+      if (pathname === '/cart/change.js' || pathname === '/cart/update.js') {
+        var raw2 = readRaw();
+        if (pathname === '/cart/change.js') {
+          var idx = b.line ? Number(b.line) - 1 : raw2.findIndex(function (x) {
+            return String(x.variant_id) === String(b.id) || (String(x.variant_id) + ':de') === String(b.id);
+          });
+          var q = parseInt(b.quantity, 10) || 0;
+          if (idx >= 0 && raw2[idx]) {
+            if (q <= 0) raw2.splice(idx, 1); else raw2[idx].quantity = q;
+          }
+        } else if (b.updates) {
+          if (Array.isArray(b.updates)) {
+            b.updates.forEach(function (q, i) { if (raw2[i]) raw2[i].quantity = Number(q) || 0; });
+            raw2 = raw2.filter(function (x) { return x.quantity > 0; });
+          } else {
+            Object.keys(b.updates).forEach(function (id) {
+              var i2 = raw2.findIndex(function (x) { return String(x.variant_id) === String(id); });
+              var q2 = Number(b.updates[id]) || 0;
+              if (i2 >= 0) { if (q2 <= 0) raw2.splice(i2, 1); else raw2[i2].quantity = q2; }
+            });
+          }
+        }
+        saveRaw(raw2);
+        return { status: 200, data: buildCart(cat) };
+      }
+      return null;
+    });
+  }
+
+  function normPath(url) {
+    try { return new URL(url, location.origin).pathname; } catch (e) { return ''; }
+  }
+  function isCartRoute(p) {
+    return /^\/cart(\.js|\.json|\/add\.js|\/change\.js|\/update\.js|\/clear\.js)$/.test(p);
+  }
+
+  // Intercept fetch
+  var origFetch = window.fetch.bind(window);
+  window.fetch = function (input, init) {
+    var url = typeof input === 'string' ? input : (input && input.url) || '';
+    var p = normPath(url);
+    if (isCartRoute(p)) {
+      return handleCartApi(p, init && init.body).then(function (r) {
+        return new Response(JSON.stringify(r.data), {
+          status: r.status,
+          headers: { 'Content-Type': 'application/json' }
+        });
+      });
+    }
+    return origFetch(input, init);
+  };
+
+  // Intercept XMLHttpRequest
+  var origOpen = XMLHttpRequest.prototype.open;
+  var origSend = XMLHttpRequest.prototype.send;
+  XMLHttpRequest.prototype.open = function (m, u) {
+    if (typeof m === 'string') m = m.replace(/\.html$/i, '');
+    if (typeof u === 'string' && /api\.dooki\.com\.br|api\.yampi\.io/i.test(u)) u = '/cart.json';
+    this.__deUrl = u;
+    return origOpen.apply(this, [m, u].concat([].slice.call(arguments, 2)));
+  };
+  XMLHttpRequest.prototype.send = function (body) {
+    var p = normPath(this.__deUrl || '');
+    if (isCartRoute(p)) {
+      var xhr = this;
+      handleCartApi(p, body).then(function (r) {
+        var txt = JSON.stringify(r.data);
+        Object.defineProperty(xhr, 'readyState', { configurable: true, value: 4 });
+        Object.defineProperty(xhr, 'status', { configurable: true, value: r.status });
+        Object.defineProperty(xhr, 'responseText', { configurable: true, value: txt });
+        Object.defineProperty(xhr, 'response', { configurable: true, value: txt });
+        if (typeof xhr.onreadystatechange === 'function') xhr.onreadystatechange();
+        if (typeof xhr.onload === 'function') xhr.onload();
+      });
+      return;
+    }
+    return origSend.apply(this, arguments);
+  };
+
+  // Intercept regular form submit to /cart/add
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (f && f.tagName === 'FORM' && /\/cart\/add\b/.test(f.getAttribute('action') || '')) {
+      e.preventDefault();
+      handleCartApi('/cart/add.js', new FormData(f)).then(function () { location.href = '/checkout'; });
+    }
+  }, true);
+
+  var go = function () { location.href = '/checkout'; };
+  window.getNewCheckoutURL = go; window.yampiClick = go;
+  window.showYampiLoader = function () {}; window.hideYampiLoader = function () {};
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (a && /(^|\/)(a\/)?checkout\/?(\?|#|$)/.test(a.getAttribute('href'))) { e.preventDefault(); go(); }
+    var btn = e.target.closest && e.target.closest('button[name="checkout"],.yampi_purchase_confirmation_btn');
+    if (btn) { e.preventDefault(); go(); }
+  }, true);
+
+  updateBadges();
+  loadCatalog();
+
+  if (/\/cart(\.html)?$/i.test(location.pathname)) {
+    var brl = function (c) { return (c / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }); };
+    var renderCart = function () {
+      loadCatalog().then(function (cat) {
+        var cart = buildCart(cat);
+        var host = document.querySelector('main') || document.querySelector('#main') || document.body;
+        if (!cart.items.length) return;
+        var box = document.getElementById('de-cart-box');
+        if (!box) {
+          box = document.createElement('div');
+          box.id = 'de-cart-box';
+          box.style.cssText = 'max-width:900px;margin:32px auto;padding:24px;background:#fff;border:1px solid #e6e2d8;border-radius:12px;font-family:Poppins,Arial,sans-serif';
+          host.innerHTML = '';
+          host.appendChild(box);
+        }
+        box.innerHTML = '<h1 style="font-size:22px;margin:0 0 18px">Seu Carrinho de Compras</h1>' +
+          cart.items.map(function (it, idx) {
+            return '<div style="display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #eee">' +
+              '<img src="' + it.image + '" style="width:64px;height:64px;object-fit:contain;border:1px solid #eee;border-radius:8px">' +
+              '<div style="flex:1"><b>' + it.title + '</b><div style="color:#666;font-size:13px">' + brl(it.price) + ' cada</div></div>' +
+              '<div style="display:flex;align-items:center;gap:8px">' +
+                '<button data-de-q="' + (idx + 1) + '" data-v="' + (it.quantity - 1) + '" style="width:28px;height:28px;border:1px solid #ccc;background:#fff;border-radius:6px;cursor:pointer">-</button>' +
+                '<span>' + it.quantity + '</span>' +
+                '<button data-de-q="' + (idx + 1) + '" data-v="' + (it.quantity + 1) + '" style="width:28px;height:28px;border:1px solid #ccc;background:#fff;border-radius:6px;cursor:pointer">+</button>' +
+              '</div>' +
+              '<b style="min-width:90px;text-align:right">' + brl(it.line_price) + '</b></div>';
+          }).join('') +
+          '<div style="display:flex;justify-content:space-between;align-items:center;margin-top:20px">' +
+            '<a href="/" style="color:#555">← Continuar comprando</a>' +
+            '<div style="text-align:right"><div style="font-size:18px;font-weight:700;margin-bottom:10px">Total: ' + brl(cart.total_price) + '</div>' +
+            '<a href="/checkout" style="display:inline-block;background:#b8962e;color:#fff;padding:14px 28px;border-radius:10px;font-weight:600;text-decoration:none">Finalizar compra</a></div></div>';
+        box.querySelectorAll('[data-de-q]').forEach(function (b) {
+          b.onclick = function () {
+            handleCartApi('/cart/change.js', { line: +b.dataset.deQ, quantity: +b.dataset.v })
+              .then(function () { location.reload(); });
+          };
+        });
+      });
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', renderCart);
+    else renderCart();
+  }
+})();

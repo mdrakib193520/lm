@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finalizar compra | Dubai Essence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Poppins,system-ui,Arial,sans-serif;background:#f6f5f2;color:#1c1b1b}
+header{background:#fff;border-bottom:1px solid #e6e2d8;padding:14px 20px;text-align:center}
+header img{height:52px}.wrap{max-width:1080px;margin:24px auto;padding:0 16px;display:grid;grid-template-columns:1fr 360px;gap:24px}
+@media(max-width:860px){.wrap{grid-template-columns:1fr}.summary{order:-1}}
+.card{background:#fff;border:1px solid #e6e2d8;border-radius:12px;padding:20px;margin-bottom:16px}
+h2{font-size:17px;margin:0 0 14px;display:flex;align-items:center;gap:10px}h2 span{background:#b8962e;color:#fff;border-radius:50%;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;font-size:13px}
+.row{display:grid;gap:12px;grid-template-columns:repeat(6,1fr)}.row>div{grid-column:span 6}.s2{grid-column:span 3!important}.s3{grid-column:span 2!important}.s4{grid-column:span 4!important}
+@media(max-width:560px){.s2,.s3,.s4{grid-column:span 6!important}}
+label{display:block;font-size:12px;color:#555;margin-bottom:4px}
+input,select{width:100%;padding:11px 12px;border:1px solid #d6d1c4;border-radius:8px;font-size:15px;background:#fff}input:focus,select:focus{outline:2px solid #b8962e;border-color:#b8962e}
+.opt{display:flex;align-items:center;gap:12px;border:1px solid #d6d1c4;border-radius:10px;padding:12px 14px;margin-bottom:10px;cursor:pointer}
+.opt.sel{border-color:#b8962e;background:#fbf7ea}.opt input{width:auto}.opt b{flex:1}.opt small{display:block;color:#666;font-weight:400}
+.free{color:#1a8a4a;font-weight:700}
+.btn{width:100%;border:0;border-radius:10px;background:#1c1b1b;color:#fff;padding:15px;font-size:16px;font-weight:600;cursor:pointer}.btn:disabled{opacity:.5;cursor:wait}
+.btn.gold{background:#b8962e}
+.item{display:flex;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid #f0ede4;font-size:14px}.item img{width:56px;height:56px;object-fit:contain;border:1px solid #eee;border-radius:8px;background:#fff}.item div{flex:1}
+.tot{display:flex;justify-content:space-between;padding:6px 0;font-size:14px}.tot.big{font-size:18px;font-weight:700;border-top:1px solid #e6e2d8;margin-top:6px;padding-top:12px}
+.err{background:#fdecec;color:#a11;border-radius:8px;padding:10px 12px;margin-bottom:12px;display:none;font-size:14px}
+.pix{text-align:center}.pix img{width:240px;height:240px}.code{word-break:break-all;background:#f4f1e8;border-radius:8px;padding:10px;font-size:12px;margin:12px 0;text-align:left}
+.ok{text-align:center;padding:30px 10px}.ok h1{color:#1a8a4a}.hide{display:none!important}.sec{font-size:12px;color:#777;text-align:center;margin-top:10px}
+</style>
+</head>
+<body>
+<header><a href="/"><img src="/dubai/logo_header.png?v=dubai2" alt="Dubai Essence"></a></header>
+<div class="wrap">
+ <main id="main">
+  <div class="err" id="err"></div>
+  <div id="form">
+   <div class="card"><h2><span>1</span> Seus dados</h2><div class="row">
+     <div class="s4"><label>Nome completo</label><input id="name" autocomplete="name"></div>
+     <div class="s2"><label>CPF</label><input id="cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00"></div>
+     <div class="s3"><label>E-mail</label><input id="email" type="email" autocomplete="email"></div>
+     <div class="s3"><label>Telefone (WhatsApp)</label><input id="phone" inputmode="tel" maxlength="15" placeholder="(00) 00000-0000"></div></div></div>
+   <div class="card"><h2><span>2</span> Endereço de entrega</h2><div class="row">
+     <div class="s2"><label>CEP</label><input id="cep" inputmode="numeric" maxlength="9" placeholder="00000-000"></div>
+     <div class="s4"><label>Rua</label><input id="street"></div>
+     <div class="s2"><label>Número</label><input id="number"></div>
+     <div class="s4"><label>Complemento (opcional)</label><input id="complement"></div>
+     <div class="s2"><label>Bairro</label><input id="neighborhood"></div>
+     <div class="s3"><label>Cidade</label><input id="city"></div>
+     <div class="s2"><label>Estado (UF)</label><input id="state" maxlength="2"></div></div></div>
+   <div class="card"><h2><span>3</span> Frete</h2><div id="ship"></div></div>
+   <div class="card"><h2><span>4</span> Pagamento</h2>
+     <label class="opt sel" id="o-pix"><input type="radio" name="pm" value="pix" checked><b>Pix<small>Aprovação imediata</small></b></label>
+     <label class="opt" id="o-card"><input type="radio" name="pm" value="card"><b>Cartão de crédito<small>Parcele sua compra</small></b></label>
+     <div id="cardbox" class="hide"><div class="row" style="margin-top:12px">
+       <div><label>Número do cartão</label><input id="cn" inputmode="numeric" maxlength="19" autocomplete="cc-number"></div>
+       <div><label>Nome impresso no cartão</label><input id="ch" autocomplete="cc-name"></div>
+       <div class="s3"><label>Validade (MM/AA)</label><input id="cv" maxlength="5" placeholder="MM/AA" autocomplete="cc-exp"></div>
+       <div class="s3"><label>CVV</label><input id="cc" inputmode="numeric" maxlength="4" autocomplete="cc-csc"></div>
+       <div class="s3"><label>Parcelas</label><select id="inst"></select></div></div></div>
+     <input type="hidden" id="sessionId" value="">
+   </div>
+   <button class="btn gold" id="pay">Finalizar pagamento</button>
+   <div class="sec">🔒 Pagamento seguro processado pela Unipay. Seus dados de cartão não passam pelo nosso servidor.</div>
+  </div>
+  <div id="result" class="card hide"></div>
+ </main>
+ <aside class="summary"><div class="card"><h2>Resumo do pedido</h2><div id="items"></div>
+   <div class="tot"><span>Subtotal</span><span id="sub"></span></div>
+   <div class="tot"><span>Frete</span><span id="fr">-</span></div>
+   <div class="tot big"><span>Total</span><span id="total"></span></div></div>
+   <div class="sec"><a href="/cart.html">← Voltar ao carrinho</a></div></aside>
+</div>
+<script src="/dubai/checkout.js"></script>
+</body>
+</html>

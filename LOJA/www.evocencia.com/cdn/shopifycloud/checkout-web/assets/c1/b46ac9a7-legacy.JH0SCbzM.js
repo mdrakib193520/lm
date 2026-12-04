@@ -1,0 +1,1 @@
+(function(){System.register([`./630ba094-legacy.BbX-la-U.js`,`./6ec9a0fa-legacy.DAfdSUBu.js`],function(e,t){"use strict";var n,r;function i(e){let t=r(),i=t==null?`h1`:`h${t}`;return n(i,e)}return e(`t`,i),{setters:[function(e){n=e.cn},function(e){r=e.rA}],execute:function(){}}})})();

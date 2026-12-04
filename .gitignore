@@ -1,0 +1,10 @@
+.env
+.env.*
+server/.env
+server/data/
+node_modules/
+server/node_modules/
+.vercel/
+# Mantem apenas a pasta da loja no repositorio
+LOJA/*
+!LOJA/www.evocencia.com/

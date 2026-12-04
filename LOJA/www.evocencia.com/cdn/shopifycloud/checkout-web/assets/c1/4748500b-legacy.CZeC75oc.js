@@ -1,0 +1,1 @@
+(function(){System.register([`./6ec9a0fa-legacy.DAfdSUBu.js`],function(e,t){"use strict";var n;function r(){let{shopPay:e}=n();return e}return e(`t`,r),{setters:[function(e){n=e.dA}],execute:function(){}}})})();

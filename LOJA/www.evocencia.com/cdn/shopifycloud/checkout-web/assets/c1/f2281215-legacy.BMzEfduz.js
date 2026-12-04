@@ -1,0 +1,1 @@
+(function(){System.register([`./630ba094-legacy.BbX-la-U.js`,`./6ec9a0fa-legacy.DAfdSUBu.js`],function(e,t){"use strict";var n,r,i,a;function o(){let{checkout:{negotiator:e}}=i(),t=e.parts.paymentLines;return n(()=>{let[e]=a(t.value,[r.AmazonPay]);return e})}return e(`t`,o),{setters:[function(e){n=e.Pt},function(e){r=e.TT,i=e.dA,a=e.xC}],execute:function(){}}})})();

@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "outputDirectory": "LOJA/www.evocencia.com",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/checkout", "destination": "/checkout.html" },
+    { "source": "/a/checkout", "destination": "/checkout.html" },
+    { "source": "/cart", "destination": "/cart.html" },
+    { "source": "/products/cdn/:path*", "destination": "/cdn/:path*" },
+    { "source": "/collections/cdn/:path*", "destination": "/cdn/:path*" },
+    { "source": "/pages/cdn/:path*", "destination": "/cdn/:path*" }
+  ]
+}
