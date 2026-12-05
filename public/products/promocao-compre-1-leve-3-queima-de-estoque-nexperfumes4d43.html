@@ -4401,25 +4401,811 @@ textarea.form-control {
         <!-- BEGIN app snippet: AreviewsReviewsSection --><!-- BEGIN app snippet: AreviewsStorefrontPrivacy --><!-- END app snippet -->
 
     <div id='AreviewsContainer'>
-        <div id='az_reviews' class='az_reviews AReviewsApp' data-product_id='9131564007641'>
+        <style>
+            .de-reviews-section {
+                background: #ffffff;
+                padding: 36px 24px 44px;
+                margin: 24px auto 32px;
+                font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+                color: #2b2b2b;
+            }
+            .de-reviews-title {
+                font-size: 22px;
+                font-weight: 700;
+                color: #2b2b2b;
+                margin: 0 0 16px 0;
+                text-align: left;
+                line-height: 1.3;
+            }
+            .de-reviews-divider-h {
+                border: 0;
+                border-top: 1px solid #eeeeee;
+                margin: 0 0 36px 0;
+            }
+            .de-reviews-grid {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 24px;
+                max-width: 1000px;
+                margin: 0 auto;
+            }
+            .de-reviews-col-score {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+            }
+            .de-reviews-score-line {
+                display: flex;
+                align-items: baseline;
+                justify-content: center;
+                line-height: 1;
+                margin-bottom: 10px;
+            }
+            .de-reviews-score-num {
+                font-size: 56px;
+                font-weight: 700;
+                color: #f3c621;
+                letter-spacing: -1px;
+            }
+            .de-reviews-score-max {
+                font-size: 22px;
+                font-weight: 700;
+                color: #2b2b2b;
+                margin-left: 2px;
+            }
+            .de-reviews-stars {
+                display: inline-flex;
+                align-items: center;
+                gap: 4px;
+                margin-bottom: 8px;
+            }
+            .de-reviews-stars svg {
+                width: 21px;
+                height: 21px;
+                fill: #f3c621;
+                display: block;
+            }
+            .de-reviews-count-text {
+                font-size: 13px;
+                color: #777777;
+                font-weight: 400;
+            }
+            .de-reviews-divider-v {
+                width: 1px;
+                height: 120px;
+                border-left: 1px dashed #dcdcdc;
+                flex-shrink: 0;
+            }
+            .de-reviews-col-bars {
+                flex: 1.45;
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                padding: 0 12px;
+            }
+            .de-reviews-bar-row {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+            .de-reviews-bar-label {
+                display: inline-flex;
+                align-items: center;
+                gap: 5px;
+                font-size: 14px;
+                font-weight: 500;
+                color: #333333;
+                width: 34px;
+                flex-shrink: 0;
+            }
+            .de-reviews-bar-label svg {
+                width: 14px;
+                height: 14px;
+                fill: #f3c621;
+                flex-shrink: 0;
+            }
+            .de-reviews-bar-track {
+                flex: 1;
+                height: 11px;
+                background: #d8d8d8;
+                border-radius: 999px;
+                overflow: hidden;
+                min-width: 140px;
+            }
+            .de-reviews-bar-fill {
+                height: 100%;
+                background: #f3c621;
+                border-radius: 999px;
+            }
+            .de-reviews-bar-pill {
+                min-width: 52px;
+                padding: 2px 10px;
+                border: 1px solid #ededed;
+                border-radius: 999px;
+                font-size: 13px;
+                font-weight: 500;
+                color: #333333;
+                text-align: center;
+                background: #ffffff;
+                line-height: 1.4;
+                flex-shrink: 0;
+            }
+            .de-reviews-col-cta {
+                flex: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .de-reviews-btn {
+                background: #333333;
+                color: #ffffff;
+                border: none;
+                border-radius: 8px;
+                padding: 13px 28px;
+                font-size: 14px;
+                font-weight: 500;
+                font-family: inherit;
+                cursor: pointer;
+                transition: background 0.2s ease, transform 0.15s ease;
+                white-space: nowrap;
+            }
+            .de-reviews-btn:hover {
+                background: #1c1c1c;
+            }
+            .de-reviews-btn:active {
+                transform: scale(0.98);
+            }
+            .de-reviews-form-wrap {
+                display: none;
+                max-width: 600px;
+                margin: 28px auto 0;
+                padding: 24px;
+                border: 1px solid #eeeeee;
+                border-radius: 10px;
+                background: #fafafa;
+            }
+            .de-reviews-form-wrap.is-open {
+                display: block;
+            }
+            .de-reviews-form-title {
+                font-size: 16px;
+                font-weight: 600;
+                margin: 0 0 14px;
+                color: #2b2b2b;
+            }
+            .de-reviews-star-picker {
+                display: inline-flex;
+                gap: 6px;
+                margin-bottom: 14px;
+            }
+            .de-reviews-star-btn {
+                background: none;
+                border: none;
+                padding: 2px;
+                cursor: pointer;
+                line-height: 1;
+            }
+            .de-reviews-star-btn svg {
+                width: 24px;
+                height: 24px;
+                fill: #d8d8d8;
+                transition: fill 0.15s ease;
+            }
+            .de-reviews-star-btn.is-active svg {
+                fill: #f3c621;
+            }
+            .de-reviews-field {
+                margin-bottom: 12px;
+            }
+            .de-reviews-field input,
+            .de-reviews-field textarea {
+                width: 100%;
+                padding: 10px 12px;
+                border: 1px solid #dcdcdc;
+                border-radius: 6px;
+                font-family: inherit;
+                font-size: 14px;
+                background: #ffffff;
+                color: #2b2b2b;
+                box-sizing: border-box;
+            }
+            .de-reviews-field textarea {
+                min-height: 84px;
+                resize: vertical;
+            }
+            .de-reviews-form-actions {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+            }
+            .de-reviews-cancel {
+                background: transparent;
+                border: 1px solid #cccccc;
+                color: #555555;
+                border-radius: 8px;
+                padding: 11px 20px;
+                font-size: 14px;
+                font-family: inherit;
+                cursor: pointer;
+            }
+            .de-reviews-feedback {
+                display: none;
+                margin-top: 12px;
+                padding: 12px 14px;
+                border-radius: 6px;
+                background: #edf7ed;
+                color: #1e4620;
+                font-size: 13px;
+            }
+            .de-reviews-feedback.is-visible {
+                display: block;
+            }
+            .de-reviews-cards {
+                column-count: 4;
+                column-gap: 20px;
+                margin-top: 32px;
+                padding-top: 28px;
+                border-top: 1px solid #eeeeee;
+            }
+            @media (max-width: 1024px) {
+                .de-reviews-cards {
+                    column-count: 2;
+                }
+            }
+            .de-review-card {
+                background: #ffffff;
+                border: 1px solid #f0f0f0;
+                border-radius: 12px;
+                padding: 20px 18px 16px;
+                box-shadow: 0 2px 14px rgba(0, 0, 0, 0.06);
+                display: flex;
+                flex-direction: column;
+                break-inside: avoid;
+                page-break-inside: avoid;
+                margin-bottom: 20px;
+            }
+            .de-review-card-header {
+                display: flex;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 6px;
+                margin-bottom: 8px;
+            }
+            .de-review-card-author {
+                font-size: 15px;
+                font-weight: 600;
+                color: #222222;
+                line-height: 1.3;
+            }
+            .de-review-card-verified {
+                display: inline-flex;
+                align-items: center;
+                gap: 4px;
+                font-size: 12px;
+                color: #666666;
+                font-weight: 400;
+            }
+            .de-review-card-verified svg {
+                width: 15px;
+                height: 15px;
+                display: block;
+            }
+            .de-review-card-stars {
+                display: inline-flex;
+                align-items: center;
+                gap: 3px;
+                margin-bottom: 12px;
+            }
+            .de-review-card-stars svg {
+                width: 17px;
+                height: 17px;
+                fill: #f3c621;
+                display: block;
+            }
+            .de-review-card-text {
+                font-size: 14px;
+                line-height: 1.55;
+                color: #333333;
+                margin: 0 0 14px 0;
+            }
+            .de-review-card-photo {
+                width: 100%;
+                height: auto;
+                border-radius: 10px;
+                display: block;
+                margin-bottom: 14px;
+                object-fit: cover;
+            }
+            .de-review-card-footer {
+                margin-top: auto;
+                display: flex;
+                justify-content: flex-end;
+            }
+            .de-review-like-btn {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                padding: 5px 14px;
+                border: 1px solid #e6e6e6;
+                border-radius: 999px;
+                background: #ffffff;
+                color: #555555;
+                font-size: 13px;
+                font-family: inherit;
+                cursor: pointer;
+                transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+            }
+            .de-review-like-btn:hover {
+                border-color: #cccccc;
+                background: #fafafa;
+            }
+            .de-review-like-btn.is-liked {
+                border-color: #38b249;
+                color: #2c8f3a;
+                background: #f2fbf3;
+            }
+            .de-review-like-btn svg {
+                width: 15px;
+                height: 15px;
+                stroke: currentColor;
+                fill: none;
+                stroke-width: 1.8;
+                stroke-linecap: round;
+                stroke-linejoin: round;
+            }
+            @media (max-width: 768px) {
+                .de-reviews-cards {
+                    column-count: 1;
+                }
+                .de-reviews-section {
+                    padding: 24px 14px 32px;
+                }
+                .de-reviews-title {
+                    font-size: 19px;
+                }
+                .de-reviews-divider-h {
+                    margin-bottom: 24px;
+                }
+                .de-reviews-grid {
+                    flex-direction: column;
+                    gap: 24px;
+                }
+                .de-reviews-divider-v {
+                    display: none;
+                }
+                .de-reviews-col-bars {
+                    width: 100%;
+                    padding: 0;
+                }
+                .de-reviews-col-cta {
+                    width: 100%;
+                }
+                .de-reviews-btn {
+                    width: 100%;
+                }
+            }
+        </style>
 
-        </div>
+        <section class="de-reviews-section" aria-label="Avaliações de Clientes">
+            <h2 class="de-reviews-title">Avaliações de Clientes</h2>
+            <hr class="de-reviews-divider-h">
+
+            <div class="de-reviews-grid">
+                <div class="de-reviews-col-score">
+                    <div class="de-reviews-score-line">
+                        <span class="de-reviews-score-num">4.9</span><span class="de-reviews-score-max">/5</span>
+                    </div>
+                    <div class="de-reviews-stars" aria-label="Nota 4.9 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <div class="de-reviews-count-text">De 419 avaliações</div>
+                </div>
+
+                <div class="de-reviews-divider-v" aria-hidden="true"></div>
+
+                <div class="de-reviews-col-bars">
+                    <div class="de-reviews-bar-row">
+                        <span class="de-reviews-bar-label">5 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg></span>
+                        <div class="de-reviews-bar-track"><div class="de-reviews-bar-fill" style="width:94.99%"></div></div>
+                        <span class="de-reviews-bar-pill">398</span>
+                    </div>
+                    <div class="de-reviews-bar-row">
+                        <span class="de-reviews-bar-label">4 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg></span>
+                        <div class="de-reviews-bar-track"><div class="de-reviews-bar-fill" style="width:2.86%"></div></div>
+                        <span class="de-reviews-bar-pill">12</span>
+                    </div>
+                    <div class="de-reviews-bar-row">
+                        <span class="de-reviews-bar-label">3 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg></span>
+                        <div class="de-reviews-bar-track"><div class="de-reviews-bar-fill" style="width:0.95%"></div></div>
+                        <span class="de-reviews-bar-pill">4</span>
+                    </div>
+                    <div class="de-reviews-bar-row">
+                        <span class="de-reviews-bar-label">2 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg></span>
+                        <div class="de-reviews-bar-track"><div class="de-reviews-bar-fill" style="width:0.95%"></div></div>
+                        <span class="de-reviews-bar-pill">4</span>
+                    </div>
+                    <div class="de-reviews-bar-row">
+                        <span class="de-reviews-bar-label">1 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg></span>
+                        <div class="de-reviews-bar-track"><div class="de-reviews-bar-fill" style="width:0.24%"></div></div>
+                        <span class="de-reviews-bar-pill">1</span>
+                    </div>
+                </div>
+
+                <div class="de-reviews-divider-v" aria-hidden="true"></div>
+
+                <div class="de-reviews-col-cta">
+                    <button type="button" class="de-reviews-btn" id="deWriteReviewToggle">Escreva uma crítica</button>
+                </div>
+            </div>
+
+            <div class="de-reviews-form-wrap" id="deReviewFormWrap">
+                <h3 class="de-reviews-form-title">Escreva sua avaliação</h3>
+                <form id="deReviewForm">
+                    <div class="de-reviews-star-picker" id="deStarPicker" role="radiogroup" aria-label="Escolha uma nota">
+                        <button type="button" class="de-reviews-star-btn is-active" data-val="1" aria-label="1 estrela"><svg viewBox="0 0 24 24"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg></button>
+                        <button type="button" class="de-reviews-star-btn is-active" data-val="2" aria-label="2 estrelas"><svg viewBox="0 0 24 24"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg></button>
+                        <button type="button" class="de-reviews-star-btn is-active" data-val="3" aria-label="3 estrelas"><svg viewBox="0 0 24 24"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg></button>
+                        <button type="button" class="de-reviews-star-btn is-active" data-val="4" aria-label="4 estrelas"><svg viewBox="0 0 24 24"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg></button>
+                        <button type="button" class="de-reviews-star-btn is-active" data-val="5" aria-label="5 estrelas"><svg viewBox="0 0 24 24"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg></button>
+                    </div>
+                    <div class="de-reviews-field">
+                        <input type="text" name="reviewer_name" placeholder="Seu nome" required>
+                    </div>
+                    <div class="de-reviews-field">
+                        <textarea name="reviewer_comment" placeholder="Conte sua experiência com o produto..." required></textarea>
+                    </div>
+                    <div class="de-reviews-form-actions">
+                        <button type="submit" class="de-reviews-btn">Enviar avaliação</button>
+                        <button type="button" class="de-reviews-cancel" id="deReviewCancel">Cancelar</button>
+                    </div>
+                    <div class="de-reviews-feedback" id="deReviewFeedback">Obrigado! Sua avaliação foi enviada e será publicada após moderação.</div>
+                </form>
+            </div>
+
+            <div class="de-reviews-cards" id="deReviewsCards">
+                <article class="de-review-card">
+                    <div class="de-review-card-header">
+                        <span class="de-review-card-author">Regina Aparício</span>
+                        <span class="de-review-card-verified">
+                            Verificado
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <rect width="20" height="20" rx="4" fill="#38b249"/>
+                                <path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="de-review-card-stars" aria-label="5 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <p class="de-review-card-text">O ponto forte da loja é a qualidade dos produtos e as opções de itens! Mas melhor ainda foi a facilidade que itve em comprar esse produto que por sinal ameii mtt</p>
+                    <img class="de-review-card-photo" src="../cdn/reviews/regina-aparicio.jpg" alt="Foto do produto enviada por Regina Aparício" loading="lazy">
+                    <div class="de-review-card-footer">
+                        <button type="button" class="de-review-like-btn" data-base="0" aria-label="Marcar avaliação como útil">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3zm0 0l4-7a2 2 0 0 1 3 1.7V10h5.2a2 2 0 0 1 2 2.3l-1.2 7a2 2 0 0 1-2 1.7H7"/></svg>
+                            <span class="de-review-like-count">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="de-review-card">
+                    <div class="de-review-card-header">
+                        <span class="de-review-card-author">Vanessa</span>
+                        <span class="de-review-card-verified">
+                            Verificado
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <rect width="20" height="20" rx="4" fill="#38b249"/>
+                                <path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="de-review-card-stars" aria-label="5 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <p class="de-review-card-text">Gente, eu fiquei apaixonada nesse perfume. Cheiro maravilhoso, a fixação do cheiro na pele dura o dia inteiro. Dá pra ser usado no trabalho tb. E olha essa caixa toda trabalhada, o frasco maravilhoso. Uma excelente dica para dar de presente, não tem como não gostar. Nota 1000. Tô me sentindo realizada!</p>
+                    <img class="de-review-card-photo" src="../cdn/reviews/vanessa.jpg" alt="Foto do produto enviada por Vanessa" loading="lazy">
+                    <div class="de-review-card-footer">
+                        <button type="button" class="de-review-like-btn" data-base="0" aria-label="Marcar avaliação como útil">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3zm0 0l4-7a2 2 0 0 1 3 1.7V10h5.2a2 2 0 0 1 2 2.3l-1.2 7a2 2 0 0 1-2 1.7H7"/></svg>
+                            <span class="de-review-like-count">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="de-review-card">
+                    <div class="de-review-card-header">
+                        <span class="de-review-card-author">Geralda Dos Santos</span>
+                        <span class="de-review-card-verified">
+                            Verificado
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <rect width="20" height="20" rx="4" fill="#38b249"/>
+                                <path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="de-review-card-stars" aria-label="5 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <p class="de-review-card-text">Estou encantada com a qualidade dos perfumes, Dubai Essence está de parabéns, ganharam mais uma cliente, chegou bem embalado qualidade nota 10 💗</p>
+                    <img class="de-review-card-photo" src="../cdn/reviews/geralda-dos-santos.jpg" alt="Foto do produto enviada por Geralda Dos Santos" loading="lazy">
+                    <div class="de-review-card-footer">
+                        <button type="button" class="de-review-like-btn" data-base="0" aria-label="Marcar avaliação como útil">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3zm0 0l4-7a2 2 0 0 1 3 1.7V10h5.2a2 2 0 0 1 2 2.3l-1.2 7a2 2 0 0 1-2 1.7H7"/></svg>
+                            <span class="de-review-like-count">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="de-review-card">
+                    <div class="de-review-card-header">
+                        <span class="de-review-card-author">Paula Santos</span>
+                        <span class="de-review-card-verified">
+                            Verificado
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <rect width="20" height="20" rx="4" fill="#38b249"/>
+                                <path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="de-review-card-stars" aria-label="5 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <p class="de-review-card-text">Muito obrigada Dubai Essence, eu amei, a entrega foi incrível, vieram super bem embalados, podem comprar sem medo pessoal, realmente a empresa cumpre com o que diz🥰🥰</p>
+                    <img class="de-review-card-photo" src="../cdn/reviews/paula-santos.jpg" alt="Foto do produto enviada por Paula Santos" loading="lazy">
+                    <div class="de-review-card-footer">
+                        <button type="button" class="de-review-like-btn" data-base="0" aria-label="Marcar avaliação como útil">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3zm0 0l4-7a2 2 0 0 1 3 1.7V10h5.2a2 2 0 0 1 2 2.3l-1.2 7a2 2 0 0 1-2 1.7H7"/></svg>
+                            <span class="de-review-like-count">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="de-review-card">
+                    <div class="de-review-card-header">
+                        <span class="de-review-card-author">Lili Rodrigues</span>
+                        <span class="de-review-card-verified">
+                            Verificado
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <rect width="20" height="20" rx="4" fill="#38b249"/>
+                                <path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="de-review-card-stars" aria-label="5 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <p class="de-review-card-text">Não conhecia ela linha árabe, gostei muito!</p>
+                    <img class="de-review-card-photo" src="../cdn/reviews/lili-rodrigues.jpg" alt="Foto do produto enviada por Lili Rodrigues" loading="lazy">
+                    <div class="de-review-card-footer">
+                        <button type="button" class="de-review-like-btn" data-base="0" aria-label="Marcar avaliação como útil">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3zm0 0l4-7a2 2 0 0 1 3 1.7V10h5.2a2 2 0 0 1 2 2.3l-1.2 7a2 2 0 0 1-2 1.7H7"/></svg>
+                            <span class="de-review-like-count">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="de-review-card">
+                    <div class="de-review-card-header">
+                        <span class="de-review-card-author">Jasmin Da Luz</span>
+                        <span class="de-review-card-verified">
+                            Verificado
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <rect width="20" height="20" rx="4" fill="#38b249"/>
+                                <path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="de-review-card-stars" aria-label="5 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <p class="de-review-card-text">Gostei muito da atenção que tiveram comigo, o produto de qualidade e pontualidade. Sim, voltareii</p>
+                    <img class="de-review-card-photo" src="../cdn/reviews/jasmin-da-luz.jpg" alt="Foto do produto enviada por Jasmin Da Luz" loading="lazy">
+                    <div class="de-review-card-footer">
+                        <button type="button" class="de-review-like-btn" data-base="0" aria-label="Marcar avaliação como útil">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3zm0 0l4-7a2 2 0 0 1 3 1.7V10h5.2a2 2 0 0 1 2 2.3l-1.2 7a2 2 0 0 1-2 1.7H7"/></svg>
+                            <span class="de-review-like-count">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="de-review-card">
+                    <div class="de-review-card-header">
+                        <span class="de-review-card-author">Mari Paula</span>
+                        <span class="de-review-card-verified">
+                            Verificado
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <rect width="20" height="20" rx="4" fill="#38b249"/>
+                                <path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="de-review-card-stars" aria-label="5 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <p class="de-review-card-text">Sem dúvidas perfeito, impecável e o cheiro nem se fala ameei! 💖💖😍</p>
+                    <img class="de-review-card-photo" src="../cdn/reviews/mari-paula.jpg" alt="Foto do produto enviada por Mari Paula" loading="lazy">
+                    <div class="de-review-card-footer">
+                        <button type="button" class="de-review-like-btn" data-base="0" aria-label="Marcar avaliação como útil">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3zm0 0l4-7a2 2 0 0 1 3 1.7V10h5.2a2 2 0 0 1 2 2.3l-1.2 7a2 2 0 0 1-2 1.7H7"/></svg>
+                            <span class="de-review-like-count">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="de-review-card">
+                    <div class="de-review-card-header">
+                        <span class="de-review-card-author">Angélica Castro</span>
+                        <span class="de-review-card-verified">
+                            Verificado
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <rect width="20" height="20" rx="4" fill="#38b249"/>
+                                <path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="de-review-card-stars" aria-label="5 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <p class="de-review-card-text">Gostei recomendo esses perfumes! Nunca tinha visto uma oferta tão boa assim na internet de produtos de qualidade tão alta</p>
+                    <img class="de-review-card-photo" src="../cdn/reviews/angelica-castro.jpg" alt="Foto do produto enviada por Angélica Castro" loading="lazy">
+                    <div class="de-review-card-footer">
+                        <button type="button" class="de-review-like-btn" data-base="0" aria-label="Marcar avaliação como útil">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3zm0 0l4-7a2 2 0 0 1 3 1.7V10h5.2a2 2 0 0 1 2 2.3l-1.2 7a2 2 0 0 1-2 1.7H7"/></svg>
+                            <span class="de-review-like-count">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="de-review-card">
+                    <div class="de-review-card-header">
+                        <span class="de-review-card-author">Nadia Machado</span>
+                        <span class="de-review-card-verified">
+                            Verificado
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <rect width="20" height="20" rx="4" fill="#38b249"/>
+                                <path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="de-review-card-stars" aria-label="5 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <p class="de-review-card-text">Recomendo, entrega rápida. Pelo preço que paguei na promoção valeu super a pena!!</p>
+                    <img class="de-review-card-photo" src="../cdn/reviews/nadia-machado.jpg" alt="Foto do produto enviada por Nadia Machado" loading="lazy">
+                    <div class="de-review-card-footer">
+                        <button type="button" class="de-review-like-btn" data-base="0" aria-label="Marcar avaliação como útil">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3zm0 0l4-7a2 2 0 0 1 3 1.7V10h5.2a2 2 0 0 1 2 2.3l-1.2 7a2 2 0 0 1-2 1.7H7"/></svg>
+                            <span class="de-review-like-count">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="de-review-card">
+                    <div class="de-review-card-header">
+                        <span class="de-review-card-author">Eliana Andrade</span>
+                        <span class="de-review-card-verified">
+                            Verificado
+                            <svg viewBox="0 0 20 20" aria-hidden="true">
+                                <rect width="20" height="20" rx="4" fill="#38b249"/>
+                                <path d="M5.5 10.3l3 3 6-6.3" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="de-review-card-stars" aria-label="5 de 5 estrelas">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c.46 0 .88.26 1.08.68l2.48 5.03 5.55.81c.97.14 1.36 1.33.66 2.02l-4.02 3.92.95 5.53c.17.97-.85 1.71-1.72 1.25L12 19.12l-4.98 2.62c-.87.46-1.89-.28-1.72-1.25l.95-5.53-4.02-3.92c-.7-.69-.31-1.88.66-2.02l5.55-.81 2.48-5.03c.2-.42.62-.68 1.08-.68z"/></svg>
+                    </div>
+                    <p class="de-review-card-text">Incrível de verdade, sem dúvida o mais diferenciado que já senti!</p>
+                    <img class="de-review-card-photo" src="../cdn/reviews/eliana-andrade.jpg" alt="Foto do produto enviada por Eliana Andrade" loading="lazy">
+                    <div class="de-review-card-footer">
+                        <button type="button" class="de-review-like-btn" data-base="0" aria-label="Marcar avaliação como útil">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h3zm0 0l4-7a2 2 0 0 1 3 1.7V10h5.2a2 2 0 0 1 2 2.3l-1.2 7a2 2 0 0 1-2 1.7H7"/></svg>
+                            <span class="de-review-like-count">0</span>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
     </div>
 
-<link href='../../areviewsapp.com/css/reviews_online.css' rel='stylesheet' type='text/css'>
+<script>
+(function () {
+    var toggleBtn = document.getElementById('deWriteReviewToggle');
+    var formWrap = document.getElementById('deReviewFormWrap');
+    var cancelBtn = document.getElementById('deReviewCancel');
+    var form = document.getElementById('deReviewForm');
+    var feedback = document.getElementById('deReviewFeedback');
+    var starBtns = document.querySelectorAll('#deStarPicker .de-reviews-star-btn');
 
-
-
-<script type='text/javascript'>
-    var customer_id = null;
-    var success = false;
-    var counter = 0;
+    if (toggleBtn && formWrap) {
+        toggleBtn.addEventListener('click', function () {
+            formWrap.classList.toggle('is-open');
+            if (feedback) feedback.classList.remove('is-visible');
+        });
+    }
+    if (cancelBtn && formWrap) {
+        cancelBtn.addEventListener('click', function () {
+            formWrap.classList.remove('is-open');
+        });
+    }
+    starBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var val = parseInt(btn.getAttribute('data-val'), 10);
+            starBtns.forEach(function (b) {
+                var bVal = parseInt(b.getAttribute('data-val'), 10);
+                b.classList.toggle('is-active', bVal <= val);
+            });
+        });
+    });
+    if (form) {
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            form.reset();
+            if (feedback) feedback.classList.add('is-visible');
+        });
+    }
+    document.querySelectorAll('.areviews_top_rating_button').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var target = document.getElementById('AreviewsContainer');
+            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+    });
+    document.querySelectorAll('.de-review-like-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var liked = btn.classList.toggle('is-liked');
+            var base = parseInt(btn.getAttribute('data-base') || '0', 10);
+            var countEl = btn.querySelector('.de-review-like-count');
+            if (countEl) countEl.textContent = String(liked ? base + 1 : base);
+        });
+    });
+})();
 </script>
-
-
-
-<script>var product_id = document.getElementById('az_reviews').dataset.product_id;</script>
-<script src='../../areviewsapp.com/js_codes/areviews_app081e.js?v=20261112' defer></script>
 
 
 <!-- END app snippet -->
