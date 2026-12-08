@@ -91,9 +91,13 @@
       box.innerHTML = '<div class="ok"><h1>' + title + '</h1><p>' + msg + '</p><p>Pedido <b>' + o.id + '</b></p><p><a href="/">Voltar à loja</a></p></div>';
     };
     if (o.status === 'PAID' || o.status === 'AUTHORIZED') {
-      if (window.fbq && !o.__trackedPurchase) {
+      if (typeof window.gtag === 'function' && !o.__trackedPurchase) {
         o.__trackedPurchase = true;
-        window.fbq('track', 'Purchase', { value: o.total / 100, currency: 'BRL' });
+        window.gtag('event', 'purchase', {
+          transaction_id: String(o.id),
+          currency: 'BRL',
+          value: o.total / 100
+        });
       }
       return done('✅ Pagamento aprovado!', 'Obrigado pela compra! Enviamos os detalhes para o seu e-mail.');
     }
@@ -102,9 +106,13 @@
       return;
     }
     if (o.pix && o.pix.qrcode) {
-      if (window.fbq && !o.__trackedPay) {
+      if (typeof window.gtag === 'function' && !o.__trackedPay) {
         o.__trackedPay = true;
-        window.fbq('track', 'AddPaymentInfo', { value: o.total / 100, currency: 'BRL' });
+        window.gtag('event', 'add_payment_info', {
+          currency: 'BRL',
+          value: o.total / 100,
+          payment_type: 'pix'
+        });
       }
       box.innerHTML = '<div class="pix"><h2 style="justify-content:center">Pague com Pix</h2><p>Escaneie o QR Code ou copie o código abaixo. Total: <b>' + brl(o.total) + '</b></p>' +
         '<img src="/api/qr?d=' + encodeURIComponent(o.pix.qrcode) + '" alt="QR Code Pix"><div class="code" id="pcode">' + o.pix.qrcode + '</div>' +
@@ -143,8 +151,14 @@
       return;
     }
     render();
-    if (window.fbq) {
-      window.fbq('track', 'InitiateCheckout', { value: cart.total_price / 100, currency: 'BRL', num_items: cart.items.reduce(function (s, i) { return s + i.quantity; }, 0) });
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'begin_checkout', {
+        currency: 'BRL',
+        value: cart.total_price / 100,
+        items: cart.items.map(function (i) {
+          return { item_id: String(i.variant_id), item_name: i.title, price: i.price / 100, quantity: i.quantity };
+        })
+      });
     }
   });
 })();

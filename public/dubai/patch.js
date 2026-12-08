@@ -1,14 +1,19 @@
 (function () {
-  var PIXEL_ID = '1014653821161164';
-  if (!window.fbq) {
-    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
-    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-    window.fbq('init', PIXEL_ID);
-    window.fbq('track', 'PageView');
-    if (/\/products\//i.test(location.pathname)) window.fbq('track', 'ViewContent');
+  var GTM_ID = 'GTM-NBL7L63X';
+  window.dataLayer = window.dataLayer || [];
+  if (typeof window.gtag !== 'function') {
+    window.gtag = function () { window.dataLayer.push(arguments); };
+  }
+  if (!document.querySelector('script[src*="googletagmanager.com/gtm.js?id=' + GTM_ID + '"]')) {
+    var gs = document.createElement('script');
+    gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
+    var head = document.head || document.documentElement;
+    head.insertBefore(gs, head.firstChild);
+    window.gtag('js', new Date());
+  }
+  if (/\/products\//i.test(location.pathname)) {
+    window.gtag('event', 'view_item', { page_path: location.pathname });
   }
 
   var KEY = 'de_cart_v1';
@@ -185,8 +190,12 @@
         saveRaw(raw);
         var cart = buildCart(cat);
         var item = cart.items.find(function (i) { return i.variant_id === lastId; }) || cart.items[0];
-        if (window.fbq && item) {
-          window.fbq('track', 'AddToCart', { value: item.price / 100, currency: 'BRL', content_name: item.title, content_ids: [String(item.variant_id)], content_type: 'product' });
+        if (typeof window.gtag === 'function' && item) {
+          window.gtag('event', 'add_to_cart', {
+            currency: 'BRL',
+            value: item.price / 100,
+            items: [{ item_id: String(item.variant_id), item_name: item.title, price: item.price / 100, quantity: 1 }]
+          });
         }
         return { status: 200, data: item };
       }
