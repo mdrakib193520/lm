@@ -12,6 +12,10 @@
     head.insertBefore(gs, head.firstChild);
     window.gtag('js', new Date());
   }
+  if (!window.__deAwConfigured) {
+    window.__deAwConfigured = true;
+    window.gtag('config', 'AW-18604700483');
+  }
   if (/\/products\//i.test(location.pathname)) {
     window.gtag('event', 'view_item', { page_path: location.pathname });
   }

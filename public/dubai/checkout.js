@@ -93,6 +93,12 @@
     if (o.status === 'PAID' || o.status === 'AUTHORIZED') {
       if (typeof window.gtag === 'function' && !o.__trackedPurchase) {
         o.__trackedPurchase = true;
+        window.gtag('event', 'conversion', {
+          'send_to': 'AW-18604700483/Y7GfCLebwsIdEMPmtKdF',
+          'value': o.total / 100,
+          'currency': 'BRL',
+          'transaction_id': String(o.id)
+        });
         window.gtag('event', 'purchase', {
           transaction_id: String(o.id),
           currency: 'BRL',
